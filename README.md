@@ -52,16 +52,14 @@ Keep the records DNS-only until GitHub reports the custom domain and HTTPS certi
 
 ## Analytics and advertising
 
-The build supports Google Analytics and one restrained article-end AdSense placement. Add these as GitHub **Actions repository variables**:
+The build supports Google Analytics and one responsive article-end AdSense placement. Configure the integrations through GitHub **Actions repository variables**:
 
 ```text
 PUBLIC_GA_MEASUREMENT_ID=G-XXXXXXXXXX
 PUBLIC_ADS_ENABLED=true
-PUBLIC_ADSENSE_CLIENT=ca-pub-XXXXXXXXXXXXXXXX
-PUBLIC_ADSENSE_ARTICLE_SLOT=1234567890
 ```
 
-These values are intentionally public in the generated HTML. Leave them unset for a tracking-free local build. AdSense must approve `diaryfolio.com` before ads can appear, and privacy/consent requirements must be completed first. See `docs/advertising-and-analytics.md`.
+The deployment workflow supplies the publisher and slot IDs for the `default1` AdSense unit. Local builds are tracking-free by default. AdSense must approve `diaryfolio.com` before ads can appear, and privacy and consent requirements must be completed first. See `docs/advertising-and-analytics.md`.
 
 When Analytics is configured, DiaryFolio uses basic consent mode: the Google tag is not loaded until the visitor accepts optional analytics. The footer provides a permanent privacy link and cookie-settings control. The built-in consent flow does not authorise AdSense; keep advertising disabled until its separate CMP requirements are satisfied.
 

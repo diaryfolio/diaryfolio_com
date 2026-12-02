@@ -36,8 +36,8 @@ jobs:
         env:
           PUBLIC_GA_MEASUREMENT_ID: ${{ vars.PUBLIC_GA_MEASUREMENT_ID }}
           PUBLIC_ADS_ENABLED: ${{ vars.PUBLIC_ADS_ENABLED }}
-          PUBLIC_ADSENSE_CLIENT: ${{ vars.PUBLIC_ADSENSE_CLIENT }}
-          PUBLIC_ADSENSE_ARTICLE_SLOT: ${{ vars.PUBLIC_ADSENSE_ARTICLE_SLOT }}
+          PUBLIC_ADSENSE_CLIENT: 'ca-pub-2929844690681729'
+          PUBLIC_ADSENSE_ARTICLE_SLOT: '2707723572'
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5

@@ -37,7 +37,7 @@ const articleStructuredData = {
       {visibleLabels.length > 0 && <p class="tags">{visibleLabels.map((label) => <span>{label}</span>)}{hiddenLabelCount > 0 && <span class="tag-more">+{hiddenLabelCount}</span>}</p>}
     </header>
     <div class="prose"><Content /></div>
-    <AdSlot slot={import.meta.env.PUBLIC_ADSENSE_ARTICLE_SLOT ?? ''} format="fluid" />
+    <AdSlot slot={import.meta.env.PUBLIC_ADSENSE_ARTICLE_SLOT ?? ''} />
   </article>
   <script>
     import { enhanceArticle } from '../scripts/article';

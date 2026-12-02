@@ -51,10 +51,11 @@ The static privacy page at `/privacy.html` describes this behaviour and is inclu
 
 AdSense code also works technically, but approval is domain- and policy-based. Submit `diaryfolio.com` to AdSense; do not rely on the project URL under `github.io` for approval. After approval:
 
-1. Add the publisher and slot IDs as GitHub Actions repository variables.
-2. Set `PUBLIC_ADS_ENABLED=true`.
-3. Publish an `ads.txt` file using the exact line supplied by AdSense.
-4. Implement a separate Google-certified CMP flow for the intended audience and jurisdictions.
+1. Confirm `ads.txt` matches the line supplied by AdSense for the publisher.
+2. Implement a separate Google-certified CMP flow for the intended audience and jurisdictions.
+3. Set the GitHub Actions repository variable `PUBLIC_ADS_ENABLED` to `true` and run a fresh deployment.
+
+The Pages workflow supplies the production publisher and slot IDs for `default1` (`ca-pub-2929844690681729` and `2707723572`). The article template renders one full-width responsive Display placement with `data-ad-format="auto"` at the end of each article. The privacy page describes AdSense and Google's advertising privacy settings when ads are enabled.
 
 The built-in analytics consent panel does not grant or communicate advertising consent. Keep `PUBLIC_ADS_ENABLED` unset or false until the separate advertising consent flow is complete.
 

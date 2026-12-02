@@ -198,3 +198,14 @@ so a static external SVG can serve both the article and card. Inline SVGs remain
 available for animation but are not card thumbnails. Writers verify actual
 dimensions, byte size, decoded quality, card appearance, and desktop/mobile
 rendering before handoff. SVGs may not hide embedded raster payloads.
+
+## D-015 - Use the responsive Display unit at the end of articles
+
+**Status:** Accepted
+
+**Decision:** Use Google's `default1` unit (`2707723572`) in the existing
+article-end placement with `data-ad-format="auto"` and full-width
+responsiveness. Keep the production publisher and slot IDs in the Pages
+workflow so a deployment uses the current unit.
+
+**Details:** [GitHub Pages with Cloudflare DNS](github-pages-cloudflare.md)

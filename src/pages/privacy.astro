@@ -1,5 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+
+const adsEnabled = import.meta.env.PUBLIC_ADS_ENABLED === 'true' && Boolean(import.meta.env.PUBLIC_ADSENSE_CLIENT);
 ---
 
 <BaseLayout
@@ -42,12 +44,18 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       </p>
 
       <h2>Advertising</h2>
-      <p>
-        The analytics choice described here does not grant advertising consent. Advertising must remain disabled unless a
-        separate, appropriate consent-management process is configured.
-      </p>
+      {adsEnabled ? (
+        <p>
+          DiaryFolio uses Google AdSense to display ads. Google and its advertising partners may use cookies and other
+          information to serve and measure ads. Where Google shows an advertising consent message, use its privacy
+          settings link to review or change your ad choices. The site's Cookie settings control applies to Analytics.
+          Learn more about <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from sites that use its services</a>.
+        </p>
+      ) : (
+        <p>This build has advertising disabled.</p>
+      )}
 
-      <p><small>Last updated: 19 August 2026.</small></p>
+      <p><small>Last updated: 2 December 2026.</small></p>
     </div>
   </article>
 </BaseLayout>

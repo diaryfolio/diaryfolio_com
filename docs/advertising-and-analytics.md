@@ -45,17 +45,13 @@ The built-in consent panel covers Analytics only. It does not grant advertising 
 Before enabling AdSense:
 
 1. Add `diaryfolio.com` in Google AdSense and complete its review.
-2. Create a responsive Display ad unit and copy its numeric ad-slot ID.
+2. Confirm that the responsive Display ad unit `default1` is available in the AdSense account for publisher `ca-pub-2929844690681729`.
 3. Configure an appropriate certified CMP through AdSense **Privacy & messaging** for UK, EEA, and Swiss traffic.
 4. Update the privacy information and test advertising consent separately.
 5. Add the exact `ads.txt` line supplied by AdSense.
 
-Only after those steps, add GitHub Actions repository variables:
+After those steps, set the GitHub Actions repository variable `PUBLIC_ADS_ENABLED` to `true` and run **Deploy to GitHub Pages** from `main`. The deployment workflow supplies publisher `ca-pub-2929844690681729` and slot `2707723572` for `default1`. The placement uses `data-ad-format="auto"` and full-width responsiveness at the end of each article.
 
-```dotenv
-PUBLIC_ADS_ENABLED=true
-PUBLIC_ADSENSE_CLIENT=ca-pub-XXXXXXXXXXXXXXXX
-PUBLIC_ADSENSE_ARTICLE_SLOT=1234567890
-```
+To show only the manual placement, turn off Auto ads for `diaryfolio.com` under **Ads → By site** in AdSense. Google controls Auto ads separately from the article template.
 
-AdSense renders only when all required values are present. Its responsive placement appears once at the end of article pages and does not appear on the homepage, archive, search, or privacy page.
+For a local build, pass `PUBLIC_ADS_ENABLED=true`, `PUBLIC_ADSENSE_CLIENT=ca-pub-2929844690681729`, and `PUBLIC_ADSENSE_ARTICLE_SLOT=2707723572` to `npm run build`. After deployment, check the HTML source of an article for the new slot ID and one `adsbygoogle` placement. The homepage, archive, search, and privacy page have no manual ad placements.
