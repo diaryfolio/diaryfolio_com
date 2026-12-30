@@ -2,6 +2,15 @@
 
 Read this file before changing the site. DiaryFolio is a compact, static technical blog with a long-lived archive. The generated site is hosted on GitHub Pages at `https://diaryfolio.com`; Astro is a build-time tool only.
 
+## Owner-controlled Git and publication
+
+The owner handles all branches, commits, remote updates, pull requests and
+deployments. This applies to every agent and tool. Work only in the checkout
+the owner provides. Never create or switch branches or worktrees, alter Git
+state, stage, commit, stash, reset, cherry-pick, merge, rebase, push, open
+or update a pull request, trigger a workflow or deploy. Use read-only Git
+commands for inspection. Leave changes unstaged and report the local results.
+
 ## Non-negotiable product decisions
 
 - Keep the interface compact and technical. Do not introduce oversized editorial or magazine-style headings.
@@ -121,4 +130,4 @@ git diff --check
 
 For interface changes, also inspect the local production preview at desktop and narrow widths. Check the homepage, search (including a real query), and at least one article with code or media. Confirm there is no horizontal overflow or browser-console error.
 
-Do not push or deploy unless the owner explicitly asks. Leave a production preview available when the owner asks to test locally.
+Leave a production preview available when the owner asks to test locally.

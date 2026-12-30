@@ -2,6 +2,9 @@
 
 DiaryFolio is a static Astro technical blog migrated from a Google Takeout Blogger export. It preserves the original `.html` article URLs and is designed to deploy to GitHub Pages at `https://diaryfolio.com`.
 
+The owner handles branching, commits, pull requests and deployment. Agents
+edit and validate files in the supplied checkout and leave them unstaged.
+
 ## Run locally
 
 ```bash

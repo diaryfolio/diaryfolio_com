@@ -229,6 +229,21 @@ layout and any interactive results in the production preview.
 
 **Details:** [Research notes](design-system.md#research-notes)
 
+## D-019 - Reserve Git operations and publication for the owner
+
+**Status:** Accepted
+
+**Decision:** Agents edit and validate files in the owner's current checkout.
+Only the owner creates or switches branches and worktrees, stages changes,
+commits, pushes, manages pull requests, merges or triggers deployment.
+
+**Why:** The owner decides which changes enter each release.
+
+**Consequences:** Agents report local results and leave changes unstaged.
+The owner controls when changes reach the existing Pages workflow.
+
+**Details:** [GitHub Pages with Cloudflare DNS](github-pages-cloudflare.md)
+
 ## D-017 - Make research notes discoverable by tag
 
 **Status:** Accepted
