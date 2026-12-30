@@ -17,7 +17,7 @@ export async function GET() {
       date: post.data.date,
       labels: getPostLabels(post),
       description: post.data.description ?? '',
-      text: stripMarkup(post.body ?? '')
+      text: [stripMarkup(post.body ?? ''), ...(post.data.search_terms ?? [])].join(' ')
     }));
 
   return new Response(JSON.stringify(posts), {

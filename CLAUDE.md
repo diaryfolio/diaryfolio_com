@@ -26,6 +26,9 @@ commands for inspection. Leave changes unstaged and report the local results.
 
 Apply these rules whenever creating or materially editing an article:
 
+- Select one or two subject labels from `src/post-labels.ts`. Use
+  `search_terms` for useful aliases missing from the text. The site adds
+  Research automatically. See [Article topics](docs/design/design-system.md#article-topics).
 - Use concise, direct technical prose. Prefer short sentences and focused
   paragraphs. Remove repeated conclusions, throat-clearing, and filler.
 - Use plain ASCII punctuation wherever possible. Do not use em dashes, en

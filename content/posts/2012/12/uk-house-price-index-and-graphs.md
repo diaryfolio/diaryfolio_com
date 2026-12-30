@@ -6,17 +6,9 @@ legacy_url: "/2012/12/uk-house-price-index-and-graphs.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-4333746362935885280"
 author: "df"
 labels:
-  - "houseprices"
-  - "house prices UK free"
-  - "HPI"
-  - "landregistry"
-  - "UK house prices"
-  - "rightmove"
-  - "house prices UK 2013"
-  - "Nationwide"
-  - "Business"
-  - "Lloyds"
-  - "uk house price index"
+  - "Property"
+  - "Data Visualisation"
+search_terms: ["HPI", "UK house prices", "Land Registry"]
 ---
 
 <div dir="ltr" trbidi="on">

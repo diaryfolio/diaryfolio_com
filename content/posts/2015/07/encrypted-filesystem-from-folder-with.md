@@ -6,11 +6,7 @@ legacy_url: "/2015/07/encrypted-filesystem-from-folder-with.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-8330694519485110662"
 author: "df"
 labels:
-  - "security"
-  - "password"
-  - "encryption"
-  - "encfs"
-  - "linux"
+  - "Security"
 ---
 
 <div dir="ltr" trbidi="on">

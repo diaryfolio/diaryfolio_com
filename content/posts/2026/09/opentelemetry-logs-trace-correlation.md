@@ -5,10 +5,7 @@ legacy_url: "/2026/09/opentelemetry-logs-trace-correlation.html"
 research_id: "AR_1016"
 author: "df"
 labels:
-  - "OpenTelemetry"
-  - "Observability"
-  - "Logging"
-  - "Distributed Systems"
+  - "Logging & Observability"
 description: "How OpenTelemetry LogRecords use TraceId, SpanId, Resource, Timestamp and ObservedTimestamp, with a collector pipeline and correlation checks."
 ---
 

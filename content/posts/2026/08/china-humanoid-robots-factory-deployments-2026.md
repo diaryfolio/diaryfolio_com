@@ -6,9 +6,6 @@ research_id: "AR_1002"
 author: "df"
 labels:
   - "Robotics"
-  - "AI"
-  - "Manufacturing"
-  - "China"
 description: "A practical look at China's real humanoid robot factory deployments, the tasks they perform, and the evidence still needed to prove factory-scale value."
 ---
 

@@ -5,10 +5,7 @@ legacy_url: "/2026/09/why-containers-are-not-virtual-machines.html"
 research_id: "AR_1018"
 author: "df"
 labels:
-  - "Linux"
-  - "Containers"
-  - "Docker"
-  - "Security"
+  - "Virtualisation"
 description: "A hands-on explanation of Linux namespaces, cgroups, capabilities, seccomp and the shared kernel behind containers."
 ---
 

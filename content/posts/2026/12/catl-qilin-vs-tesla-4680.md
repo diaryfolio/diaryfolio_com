@@ -4,9 +4,8 @@ date: "2026-12-30T00:00:00.000Z"
 legacy_url: "/2026/12/catl-qilin-vs-tesla-4680.html"
 author: "df"
 labels:
-  - "Battery Technology"
-  - "Electric Vehicles"
-  - "Engineering"
+  - "Batteries"
+search_terms: ["Battery Technology", "Electric Vehicles"]
 description: "The Zeekr 001 Qilin pack stores about 20% more energy per kilogram than the early Tesla Model Y 4680 pack. How much of that comes from the layout?"
 ---
 
@@ -69,7 +68,7 @@ CATL also claimed a 13% advantage over a 4680 system with the same chemistry and
   </summary>
   <h3>How much does the Tesla estimate matter?</h3>
   <p>Choose a Model Y estimate or enter your own values. The Zeekr reference stays at 140 kWh and 727 kg.</p>
-  <form id="pack-calculator" hidden>
+  <form id="pack-calculator" class="research-calculator" hidden>
     <fieldset>
       <legend>Model Y total energy</legend>
       <div class="choices">
@@ -87,7 +86,7 @@ CATL also claimed a 13% advantage over a 4680 system with the same chemistry and
       <button type="reset">Reset</button>
     </div>
     <output aria-live="polite" aria-atomic="true">
-      <span id="input-error" hidden>Enter energy between 0.1 and 10,000 kWh and mass between 0.1 and 100,000 kg.</span>
+      <span id="input-error" role="alert" hidden>Enter energy between 0.1 and 10,000 kWh and mass between 0.1 and 100,000 kg.</span>
       <span id="results">
         <span class="metric"><b>Zeekr 001</b><strong>192.6 Wh/kg</strong></span>
         <span class="track" aria-hidden="true"><span id="zeekr-bar"></span></span>

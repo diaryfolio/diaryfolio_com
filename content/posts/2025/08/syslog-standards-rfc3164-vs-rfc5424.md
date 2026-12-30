@@ -6,10 +6,7 @@ legacy_url: "/2025/08/syslog-standards-rfc3164-vs-rfc5424.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-8161463871282411798"
 author: "df"
 labels:
-  - "Syslog"
-  - "Google"
-  - "Web Development"
-  - "Data"
+  - "Logging & Observability"
 ---
 
 <p>

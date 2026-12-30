@@ -6,10 +6,9 @@ legacy_url: "/2022/01/kubernetes-n8n-setup-n8n-using-k8s-part.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-3221414577820186633"
 author: "df"
 labels:
-  - "cacerts"
-  - "kubernetes"
-  - "cyber"
-  - "n8n"
+  - "Kubernetes"
+  - "DevOps & Automation"
+search_terms: ["cacerts"]
 ---
 
 <p>We have briefly discussed on automating various tasks using n8n and installation of n8n within Kubernetes in <a href="https://diaryfolio.com/2021/12/kubernetes-n8n-setup-n8n-using-k8s-part.html" target="_blank">Part1</a>. In this part, we mostly concentrate on how to enable TLS (for https) and terminate before it hits n8n</p><p></p><div class="separator"></div><p></p><h2>Pre-Reqs</h2><p></p><ul><li>Setting up of n8n in Kubernetes ; Read&nbsp;<a href="https://diaryfolio.com/2021/12/kubernetes-n8n-setup-n8n-using-k8s-part.html" target="_blank">Part1</a></li><li>Knowledge of TLS, certificates</li></ul><p></p><h2>Summary Steps</h2><div><ul><li>Ensure n8n is configured properly with by http</li><li>Implement Kubernetes Ingress with https</li><li>There are two options from here</li><ol><li>End to end TLS by redirecting proxy to n8n&nbsp;</li><li>TLS termination at proxy and private network to be non-secure</li></ol><li>We follow the second option as it is easier, thus creating Ingress and pointing to <i>n8n</i> service</li></ul></div><h2>Steps</h2><h3>Steps in&nbsp;<i>lab_server</i></h3><p></p><ul><li>Ensure Certificate is created and implemented as a secret in Kubernetes preferably in same namespace</li></ul><pre><code class="shell">kubectl -n n8n create secret tls tls-secret --key test.key --cert test.crt

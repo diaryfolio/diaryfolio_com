@@ -6,11 +6,8 @@ legacy_url: "/2021/12/kubernetes-n8n-setup-n8n-using-k8s-part.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-5446431904899517870"
 author: "Kk"
 labels:
-  - "cloud"
-  - "kubernetes"
-  - "n8n"
-  - "k8s"
-  - "soar"
+  - "Kubernetes"
+  - "DevOps & Automation"
 ---
 
 <h2>&nbsp;Intro</h2><p>Aim of this article is to Publish <a href="https://n8n.io/" target="_blank">n8n</a> workflow automation tool into a Kubernetes environment.&nbsp; n8n is quite flexible and can be used for IOT devices for your hobby projects to act as a SOAR tool at enterprise level.</p><h4>NOTE</h4><p>A new version "<a href="https://diaryfolio.com/2025/08/scaling-great-workflow-system-n8n-on.html">Scaling n8n on Kuberetes</a>" is written for HELM chart based installation</p><h2>Pre-Reqs</h2><p></p><ul><li>Familiarity with Kubernetes (k8s)</li></ul><p></p><p>

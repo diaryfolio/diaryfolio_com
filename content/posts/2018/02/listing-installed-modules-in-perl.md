@@ -6,9 +6,7 @@ legacy_url: "/2018/02/listing-installed-modules-in-perl.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-2434607593667952974"
 author: "df"
 labels:
-  - "perl"
-  - "programming"
-  - "modules"
+  - "Programming"
 ---
 
 

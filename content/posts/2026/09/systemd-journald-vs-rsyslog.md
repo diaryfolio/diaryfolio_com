@@ -5,10 +5,8 @@ legacy_url: "/2026/09/systemd-journald-vs-rsyslog.html"
 research_id: "AR_1010"
 author: "df"
 labels:
-  - "Linux"
-  - "Operations"
-  - "Syslog"
-  - "Troubleshooting"
+  - "Linux & Unix"
+  - "Logging & Observability"
 description: "A technical guide to journald storage, metadata, rate limiting and its two integration paths with rsyslog."
 ---
 

@@ -6,12 +6,8 @@ legacy_url: "/2014/12/crud-form-using-datatables-with-dynamic.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-2749521680685059774"
 author: "df"
 labels:
-  - "crud"
-  - "datatables"
-  - "Web development"
-  - "JSON"
-  - "ajax"
-  - "jquery"
+  - "Programming"
+  - "Web Development"
 ---
 
 <div dir="ltr" trbidi="on">

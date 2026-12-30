@@ -6,13 +6,9 @@ legacy_url: "/2013/07/putty-session-automation-and-portability.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-6143678466109076621"
 author: "df"
 labels:
-  - "putty session portability"
-  - "portable putty"
-  - "keepass putty"
-  - "putty"
-  - "Technology"
-  - "session automation"
-  - "autoit putty"
+  - "Networking"
+  - "DevOps & Automation"
+search_terms: ["AutoIt", "KeePass"]
 ---
 
 <div dir="ltr" trbidi="on">

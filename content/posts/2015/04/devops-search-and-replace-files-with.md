@@ -6,15 +6,9 @@ legacy_url: "/2015/04/devops-search-and-replace-files-with.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-1588868914196114124"
 author: "df"
 labels:
-  - "python"
-  - "regex"
-  - "automation"
-  - "devops"
-  - "templates"
-  - "JSON"
-  - "pystache"
-  - "config"
-  - "mustache"
+  - "Programming"
+  - "DevOps & Automation"
+search_terms: ["Python", "Pystache"]
 ---
 
 <div dir="ltr" trbidi="on">

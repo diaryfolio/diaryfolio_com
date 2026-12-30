@@ -6,9 +6,8 @@ legacy_url: "/2014/02/intranet-single-signon-sso-and-trusted.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-7960381464686102252"
 author: "df"
 labels:
-  - "intranet"
-  - "Technology"
-  - "sso"
+  - "Identity & Access"
+  - "Web & Browsers"
 ---
 
 <div dir="ltr" trbidi="on">

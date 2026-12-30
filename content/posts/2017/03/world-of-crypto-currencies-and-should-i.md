@@ -6,11 +6,8 @@ legacy_url: "/2017/03/world-of-crypto-currencies-and-should-i.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-2038373844935559735"
 author: "df"
 labels:
-  - "cryptocurrency"
-  - "ethereum"
-  - "ripple"
-  - "blockchain"
-  - "bitcoin"
+  - "Finance & Economics"
+  - "Investing"
 ---
 
 <div dir="ltr" trbidi="on">

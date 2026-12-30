@@ -6,8 +6,8 @@ legacy_url: "/2014/03/certification-authority-and-applying.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-4754564583598004588"
 author: "df"
 labels:
-  - "Technology"
-  - "Aside"
+  - "Identity & Access"
+  - "Security"
 ---
 
 <div dir="ltr" trbidi="on">

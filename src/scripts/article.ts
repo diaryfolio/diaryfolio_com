@@ -273,6 +273,11 @@ const enhanceResearchNotes = () => {
   if (calculator) {
     void import('./pack-calculator').then(({ enablePackCalculator }) => enablePackCalculator(calculator));
   }
+
+  const runtime = notes.querySelector<HTMLFormElement>('#runtime-calculator');
+  if (runtime) {
+    void import('./runtime-calculator').then(({ enableRuntimeCalculator }) => enableRuntimeCalculator(runtime));
+  }
 };
 
 export const enhanceArticle = async () => {

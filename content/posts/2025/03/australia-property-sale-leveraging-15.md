@@ -7,7 +7,7 @@ source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-39129230610539493
 author: "KK2"
 labels:
   - "Property"
-  - "Tax"
+  - "Finance & Economics"
 ---
 
 <p>BobCo, a limited company wholly owned by Bob, originally bought a property for $1 million using $50,000 of its own capital and a $950,000 mortgage. By the time Bob sells BobCo (via a share sale), the mortgage is fully paid off, and the property is now worth $2 million. In this post, we’ll explore how this impacts the disposal—specifically Bob’s sale of BobCo’s shares—and the tax implications, including the potential use of the <b>small business 15-year exemption</b> to avoid Capital Gains Tax (CGT). Buckle up—this gets intricate!</p>

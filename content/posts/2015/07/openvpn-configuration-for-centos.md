@@ -6,11 +6,8 @@ legacy_url: "/2015/07/openvpn-configuration-for-centos.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-7298117574652003029"
 author: "df"
 labels:
-  - "pia"
-  - "vpn"
-  - "centos"
-  - "openvpn"
-  - "privateinternetaccess"
+  - "Networking"
+  - "Security"
 ---
 
 <div dir="ltr" trbidi="on">

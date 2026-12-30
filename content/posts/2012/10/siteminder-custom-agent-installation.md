@@ -6,9 +6,8 @@ legacy_url: "/2012/10/siteminder-custom-agent-installation.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-4616895123370575846"
 author: "df"
 labels:
-  - "enterprise Single Sign-on"
-  - "Technology"
-  - "siteminder"
+  - "Identity & Access"
+search_terms: ["Enterprise Single Sign-on"]
 ---
 
 <div dir="ltr" trbidi="on">

@@ -6,16 +6,8 @@ legacy_url: "/2012/09/create-your-own-passport-photo-using.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-980988620721604149"
 author: "df"
 labels:
-  - "passport photo"
-  - "UKBA"
-  - "Technology"
-  - "australia passport photo"
-  - "gimp passport photo"
-  - "india passport photo"
-  - "UKBA passport photo"
-  - "UK passport photo"
-  - "diy passport photo"
-  - "self print photo"
+  - "Passports & Visas"
+search_terms: ["UKBA", "Australia passport photo", "India passport photo"]
 ---
 
 <div dir="ltr" trbidi="on">
