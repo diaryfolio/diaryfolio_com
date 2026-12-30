@@ -22,6 +22,8 @@ description: "A practical guide to using compact choice, yes/no and score models
 - Add an `unknown` or `human_review` route. Do not force every input into a known class.
 - Tune thresholds on labelled examples from the real product. A probability of `0.8` is a signal, not a guarantee of 80 percent accuracy.
 
+[See the threshold example and research notes](#research-notes)
+
 <figure class="article-figure">
   <img src="/assets/images/original/2026/10/decision-models-d3-jev-routing-layer/decision-model-routing-layer.svg" alt="Request moving through hard rules and a compact decision model to local, specialist, frontier or human routes" width="960" height="540" />
   <figcaption>A useful decision model recommends the next lane. It does not own the policy or execute the action.</figcaption>
@@ -229,7 +231,25 @@ Do not make a decision model the sole control for:
 
 The useful mental model is a semantic control signal. It can reduce the load on larger models and people, but application code still decides what is allowed.
 
+<details id="research-notes">
+<summary><strong>Research notes</strong> <span>Thresholds, evaluation and sources</span></summary>
+
+### What a threshold changes
+
+Suppose a router flags requests for human review. In a labelled sample of 100 requests, 20 need review. At a threshold of 0.8, it flags 15 requests and catches 12 of the 20. At 0.5, it flags 30 and catches 18.
+
+| Threshold | Precision | Recall | Missed cases |
+| --- | ---: | ---: | ---: |
+| 0.8 | 12 / 15 = 80% | 12 / 20 = 60% | 8 |
+| 0.5 | 18 / 30 = 60% | 18 / 20 = 90% | 2 |
+
+In this example, 15 extra reviews catch six more cases. Use a held-out sample from your own product to estimate that trade-off. The Jev study below reports a separate legal classification experiment. Its result gives no threshold for this workflow.
+
+The runtime comparison reflects the packages available on 28 October 2026. Check the deployed package for input support before testing a route.
+
 ## Sources and further reading
+
+<div class="research-sources">
 
 | Source | What it supports |
 | --- | --- |
@@ -240,3 +260,6 @@ The useful mental model is a semantic control signal. It can reduce the load on 
 | [Releasing the Inner Jev](https://arxiv.org/abs/2610.17205) | Open decision-model training and evaluation research |
 | [vLLM Semantic Router](https://github.com/vllm-project/semantic-router) | An open routing architecture using programmable decisions and fallbacks |
 | [Ollama decision-model directory](https://ollama.com/search?c=decision) | Current model families available through the runtime |
+
+</div>
+</details>

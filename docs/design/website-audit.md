@@ -16,7 +16,7 @@ The audit covers the Astro source, 113 migrated posts, generated production HTML
 | Medium | Duplicate mobile media queries overrode one another. | Fragile responsive behaviour. | Styles were consolidated into one deliberate mobile layout. |
 | Medium | Search embedded roughly 384 KB of post data directly in the HTML. | Slower HTML parsing and no independent caching. | Search data moved to a cacheable generated `search-index.json`; the UI initially shows 24 recent results. |
 | Medium | Cards could show every migrated label. | Dense, noisy cards with uneven heights. | Cards show three labels plus a compact remainder count; search results show four. |
-| Medium | The topic selector exposed hundreds of one-off migrated labels. | The filter was difficult to scan and operate. | The selector shows the 30 most-used topics; all labels remain searchable as text. |
+| Medium | The topic selector exposed hundreds of one-off migrated labels. | The filter was difficult to scan and operate. | The selector shows up to 30 popular topics and always includes Research when available. All labels remain searchable as text. |
 | Medium | Google-hosted display fonts were render-blocking. | Extra third-party request and an overly editorial visual tone. | The site now uses a fast system sans-serif and system monospace stack. |
 | Medium | Keyboard focus and skip navigation were missing. | Keyboard navigation was harder to follow. | Added a skip link, visible focus states, and current-page navigation state. |
 | Medium | Analytics loaded immediately whenever its build variable was present. | UK/EEA visitors had no prior choice and no persistent withdrawal control. | Analytics now uses a basic consent flow that blocks Google code until acceptance, remembers the choice for 180 days, and exposes Cookie settings in the footer. |
@@ -33,6 +33,16 @@ Zensical was considered, but its current focus is technical documentation and it
 
 - Several migrated posts have no description, so their cards contain only the title and metadata. New or high-traffic posts should receive concise frontmatter descriptions.
 - New posts developed from the separate research workflow may include an optional `research_id` matching `AR_[0-9]{4,}`. This is frontmatter-only provenance: reader-facing source sections link directly to important external evidence and do not expose the internal dossier ID. The public build does not read or depend on the research repository.
+- New articles include public [Research notes](design-system.md#research-notes)
+  in the Markdown body. This keeps the notes searchable in the archive and
+  allows the static page to display them without a separate data request.
+  The article script opens the disclosure for a direct link. The battery
+  calculator loads only where its form appears. Existing articles can adopt
+  the pattern individually.
+- The build derives the Research label from the public `<details id="research-notes">`
+  block. The homepage, article header, search index and topic counts use
+  the same labels. The exact filter uses `/search.html?tag=Research` and
+  combines with the existing `q` parameter.
 - A subset of images remains hosted on `blogger.googleusercontent.com`; `data/unmatched-images.csv` is the migration backlog.
 - Historic posts contain obsolete external links and embedded demos. Preserve the original text, but annotate or repair broken resources when a post is reviewed.
 - The original `.html` routes are valuable backlinks and should remain stable.

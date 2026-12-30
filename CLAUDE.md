@@ -32,6 +32,11 @@ Apply these rules whenever creating or materially editing an article:
 - Lead with the useful answer. For researched articles, place a compact
   **Quick read** near the start with the main answer, key takeaways, and the
   most important caveat.
+- End every new article with expandable **Research notes**. Add them when
+  revising recent articles with linked research. Follow the
+  [Research notes pattern](docs/design/design-system.md#research-notes)
+  for the link, worked check, evidence limits and direct sources. Include a
+  calculator when varying an input helps explain the result.
 - Use descriptive headings. Avoid clickbait, rhetorical questions used as
   padding, and headings that merely repeat the title.
 - Write for the end reader, not for the author or search engine. Explain the

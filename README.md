@@ -25,6 +25,11 @@ npm run preview
 
 The historical Takeout import is complete. Edit the Markdown files directly for future revisions; do not rerun the importer over the migrated archive.
 
+For every new article, add [expandable Research notes](docs/design/design-system.md#research-notes)
+at the end and link to them near the start. The notes live in the article
+Markdown and include a worked check, assumptions and source links.
+The site adds the **Research** tag automatically from the notes disclosure.
+
 ## GitHub Pages deployment
 
 The workflow at `.github/workflows/deploy-pages.yml` builds and deploys `dist/` whenever `main` is updated. In the GitHub repository:

@@ -1,13 +1,15 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { getPostLabels, researchLabel } from '../post-labels';
 
 const posts = (await getCollection('posts')).sort((a, b) => Date.parse(b.data.date) - Date.parse(a.data.date));
-const labelCounts = posts.flatMap((post) => post.data.labels).reduce<Record<string, number>>((counts, label) => {
+const labelCounts = posts.flatMap(getPostLabels).reduce<Record<string, number>>((counts, label) => {
   counts[label] = (counts[label] ?? 0) + 1;
   return counts;
 }, {});
 const labels = Object.entries(labelCounts)
+  .filter(([label]) => label !== researchLabel)
   .sort(([labelA, countA], [labelB, countB]) => countB - countA || labelA.localeCompare(labelB))
   .slice(0, 30)
   .map(([label]) => label);
@@ -22,9 +24,10 @@ const labels = Object.entries(labelCounts)
       <input id="archive-search" type="search" placeholder="Search articles, topics, or commands…" autocomplete="off" />
     </label>
     <div class="filter-row">
-      <label class="select-label" for="tag-filter">Filter by popular topic
+      <label class="select-label" for="tag-filter">Filter by topic
         <select id="tag-filter">
           <option value="">All topics</option>
+          {labelCounts[researchLabel] > 0 && <option value={researchLabel}>{researchLabel} ({labelCounts[researchLabel]})</option>}
           {labels.map((label) => <option value={label}>{label} ({labelCounts[label]})</option>)}
         </select>
       </label>
@@ -40,16 +43,18 @@ const labels = Object.entries(labelCounts)
     const tagFilter = document.querySelector('#tag-filter');
 
     if (input instanceof HTMLInputElement && results instanceof HTMLElement && count instanceof HTMLElement && tagFilter instanceof HTMLSelectElement) {
-      let activeTag = '';
       let searchData = [];
       const params = new URLSearchParams(window.location.search);
       input.value = params.get('q') || '';
+      tagFilter.value = params.get('tag') || '';
+      if (tagFilter.selectedIndex === -1) tagFilter.value = '';
 
       const escapeHtml = (value) => String(value).replace(/[&<>'"]/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' }[char] ?? char));
       const dateLabel = (value) => new Date(value).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 
       function render() {
         const query = input.value.trim().toLowerCase();
+        const activeTag = tagFilter.value;
         const found = searchData.filter((post) => {
           const haystack = `${post.title} ${post.description} ${post.text} ${post.labels.join(' ')}`.toLowerCase();
           return (!query || haystack.includes(query)) && (!activeTag || post.labels.includes(activeTag));
@@ -82,13 +87,15 @@ const labels = Object.entries(labelCounts)
           results.setAttribute('aria-busy', 'false');
         });
 
-      input.addEventListener('input', () => {
+      function updateSearch() {
         const url = new URL(window.location.href);
         input.value ? url.searchParams.set('q', input.value) : url.searchParams.delete('q');
+        tagFilter.value ? url.searchParams.set('tag', tagFilter.value) : url.searchParams.delete('tag');
         history.replaceState({}, '', url);
         render();
-      });
-      tagFilter.addEventListener('change', () => { activeTag = tagFilter.value; render(); });
+      }
+      input.addEventListener('input', updateSearch);
+      tagFilter.addEventListener('change', updateSearch);
     }
   </script>
 </BaseLayout>

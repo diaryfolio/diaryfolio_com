@@ -26,6 +26,8 @@ description: "France's 10-year rate has climbed sharply. A practical look at the
 
 The best description is **expensive market access under growing fiscal pressure**, not imminent insolvency.
 
+[See the yield calculations and research notes](#research-notes)
+
 ## The repricing is real
 
 The rise is large enough to change the discussion. In June, the Banque de France reported a 3.75% French 10-year yield. Agence France Tresor, or AFT, displayed a 4.90% TEC 10 rate for 2 October.
@@ -138,7 +140,20 @@ But the strongest version of the crisis argument goes too far. France has not lo
 
 "Too big to fail, too big to bail" captures the strategic bind. France is large enough that Europe would struggle to stand aside, and large enough that Europe cannot solve the problem without French fiscal choices, conditions and political consent.
 
+<details id="research-notes">
+<summary><strong>Research notes</strong> <span>Yield calculations, dates and sources</span></summary>
+
+### Reconstructing the two comparisons
+
+One basis point is 0.01 percentage points. The change in the French rate between 12 June and 2 October 2026 is (4.90 - 3.75) x 100 = **115 basis points**. The comparison uses two published snapshots of the 10-year rate.
+
+The approximate French premium over Germany uses a different calculation. Subtract the 29 September Bund yield from the 2 October French reference rate. (4.90 - 3.63) x 100 gives **127 basis points**. To measure the spread on a particular day, use yields for comparable maturities at the same time.
+
+The article uses information available on 6 October 2026. The live AFT page can show newer rates. The figures above preserve the inputs for the original comparison.
+
 ## Important sources
+
+<div class="research-sources">
 
 | Source | Used for | Important limitation |
 | --- | --- | --- |
@@ -151,3 +166,6 @@ But the strongest version of the crisis argument goes too far. France has not lo
 | [TFEU Article 123](https://eur-lex.europa.eu/eli/treaty/tfeu_2012/art_123/oj/eng) | Direct monetary-financing prohibition | Must be read with case law and programme safeguards |
 | [ESM lending toolkit](https://www.esm.europa.eu/financial-assistance/lending-toolkit) | Lending capacity, instruments and conditionality | Available instruments are not automatic entitlements |
 | [German Finance Agency 2036 Bund factsheet](https://www.deutsche-finanzagentur.de/bundeswertpapiere/factsheet/isin/DE000BU2Z072) | Nearby German 10-year yield reference | Not the same instrument or observation date as French TEC 10 |
+
+</div>
+</details>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" role="img" aria-labelledby="title description">
+  <title id="title">Cooling paths in the Qilin and Model Y 4680 packs</title>
+  <desc id="description">Viewed from above, flat blue cooling plates sit between the wide faces of rectangular Qilin cells. A blue channel curves around the sides of cylindrical 4680 cells in two staggered rows.</desc>
+  <defs>
+    <linearGradient id="case" x2="0" y2="1">
+      <stop stop-color="#e4edf2"/>
+      <stop offset="1" stop-color="#b3c5d1"/>
+    </linearGradient>
+    <g id="prismatic">
+      <rect width="262" height="48" rx="5" fill="url(#case)" stroke="#526779" stroke-width="2"/>
+      <rect x="16" y="10" width="30" height="28" rx="5" fill="#a94724"/>
+      <rect x="216" y="10" width="30" height="28" rx="5" fill="#43596b"/>
+      <path d="M23 24h16 M31 16v16 M223 24h16" stroke="white" stroke-width="3"/>
+      <rect x="114" y="18" width="34" height="12" rx="6" fill="#8197a7"/>
+    </g>
+    <g id="cylinder">
+      <circle r="32" fill="url(#case)" stroke="#526779" stroke-width="2"/>
+      <circle r="24" fill="none" stroke="#8299a9" stroke-width="2"/>
+      <circle r="14" fill="#43596b"/>
+      <path d="M-7 0H7 M0 -7V7" stroke="white" stroke-width="3"/>
+    </g>
+  </defs>
+  <rect width="640" height="440" fill="#f8fafc"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle" fill="#172731">
+    <g font-size="28" font-weight="700">
+      <text x="164" y="53">CATL Qilin</text>
+      <text x="476" y="53">Tesla 4680</text>
+    </g>
+    <path d="M320 26V410" stroke="#cbd5dc" stroke-width="2"/>
+    <g transform="translate(33 89)">
+      <use href="#prismatic"/>
+      <use href="#prismatic" y="68"/>
+      <use href="#prismatic" y="136"/>
+      <use href="#prismatic" y="204"/>
+      <path d="M0 58H262 M0 126H262 M0 194H262" stroke="#047fa4" stroke-width="16"/>
+      <path d="M0 58H262 M0 126H262 M0 194H262" stroke="#8de4f5" stroke-width="5"/>
+    </g>
+    <g transform="translate(338 215)">
+      <use href="#cylinder" x="36" y="-36"/>
+      <use href="#cylinder" x="116" y="-36"/>
+      <use href="#cylinder" x="196" y="-36"/>
+      <use href="#cylinder" x="76" y="36"/>
+      <use href="#cylinder" x="156" y="36"/>
+      <use href="#cylinder" x="236" y="36"/>
+      <g fill="none" stroke="#047fa4" stroke-width="14">
+        <path id="channel" d="M0 0 H16 Q36 14 56 0 T96 0 T136 0 T176 0 T216 0 T256 0 H276"/>
+      </g>
+      <use href="#channel" stroke="#8de4f5" stroke-width="4"/>
+    </g>
+    <g font-size="23">
+      <text x="164" y="379">Flat plates between</text>
+      <text x="164" y="407">broad cell faces</text>
+      <text x="476" y="379">Curved channel along</text>
+      <text x="476" y="407">cylindrical cell sides</text>
+    </g>
+  </g>
+</svg>

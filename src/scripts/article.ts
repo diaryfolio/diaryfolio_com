@@ -251,7 +251,32 @@ const enhanceCodeBlocks = () => {
   });
 };
 
+const enhanceResearchNotes = () => {
+  const notes = document.querySelector<HTMLDetailsElement>('details#research-notes');
+  if (!notes) return;
+
+  const openLinkedNotes = () => {
+    const target = document.getElementById(location.hash.slice(1));
+    if (!target || !notes.contains(target)) return;
+
+    notes.open = true;
+    target.scrollIntoView({ behavior: 'instant' });
+  };
+
+  openLinkedNotes();
+  window.addEventListener('hashchange', openLinkedNotes);
+  document.querySelector('a[href="#research-notes"]')?.addEventListener('click', () => {
+    notes.open = true;
+  });
+
+  const calculator = notes.querySelector<HTMLFormElement>('#pack-calculator');
+  if (calculator) {
+    void import('./pack-calculator').then(({ enablePackCalculator }) => enablePackCalculator(calculator));
+  }
+};
+
 export const enhanceArticle = async () => {
+  enhanceResearchNotes();
   await prepareMermaidDiagrams();
   await animateInlineSvgs();
   enhanceCodeBlocks();

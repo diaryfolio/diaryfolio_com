@@ -1,4 +1,5 @@
 import { getCollection } from 'astro:content';
+import { getPostLabels } from '../post-labels';
 
 const stripMarkup = (value: string) => value
   .replace(/<(script|style)[^>]*>[\s\S]*?<\/\1>/gi, ' ')
@@ -14,7 +15,7 @@ export async function GET() {
       title: post.data.title,
       url: post.data.legacy_url,
       date: post.data.date,
-      labels: post.data.labels,
+      labels: getPostLabels(post),
       description: post.data.description ?? '',
       text: stripMarkup(post.body ?? '')
     }));
