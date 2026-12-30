@@ -78,6 +78,53 @@ Technical metadata, tags, dates, code labels, and the footer use the system mono
 - Internal research identifiers remain in frontmatter and are not presented
   as reader-facing sources.
 
+## Research notes
+
+Every new article ends with an expandable **Research notes** section inside
+the reading column, before the ad slot. Add it to recent articles with linked
+research when revising them. Use a short link to `#research-notes` after
+Quick read or the lead. The section starts closed and opens when a reader
+follows that link or a link to a heading inside the notes.
+
+The public disclosure earns the **Research** tag. It appears first on the
+article, homepage card and search result. On the article and homepage it
+links to the filtered search page. Keep the usual topic labels in frontmatter
+and let the site derive Research from the notes.
+
+Write the notes in the article Markdown. Use native `details` and `summary`
+so readers can open them with a keyboard or without JavaScript. Use a short
+topic-specific description next to the label. Keep the compact border, theme
+colours and visible focus treatment. Allow room for the sticky header when
+following a link. Leave a blank line between the summary and the Markdown
+body, and before the closing tag.
+
+```html
+<details id="research-notes">
+<summary><strong>Research notes</strong> <span>Assumptions and sources</span></summary>
+
+### How to check the result
+
+Show the inputs, method, limitations and direct evidence links here.
+
+</details>
+```
+
+Choose a calculation, reproducible test or concrete example that helps a
+reader check a key claim. Explain the evidence cutoff and relevant uncertainty.
+Keep important caveats in the main article. Put the detailed source list in
+the notes and retain inline citations where readers need them. For a source
+table, put the source first, its purpose second and any limitation third.
+Wrap the table in `<div class="research-sources">` with blank lines surrounding
+the Markdown table. On phones these fields stack by source. Use original
+public explanations and keep internal identifiers and editorial material private.
+
+Add a calculator when changing an assumption helps readers understand the
+result. Label inputs and units, supply meaningful defaults, handle invalid
+values, offer Reset and announce the updated result in text. Keep a worked
+example visible without scripts. Load the calculator only on its article.
+Verify the disclosure, deep links, keyboard controls and any calculations in
+both themes at desktop and phone widths.
+
 ## Colour
 
 - Neutral slate ink and cool-grey surfaces provide the main hierarchy.

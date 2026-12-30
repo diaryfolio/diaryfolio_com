@@ -209,3 +209,38 @@ responsiveness. Keep the production publisher and slot IDs in the Pages
 workflow so a deployment uses the current unit.
 
 **Details:** [GitHub Pages with Cloudflare DNS](github-pages-cloudflare.md)
+
+## D-016 - Include expandable research notes in new articles
+
+**Status:** Accepted
+
+**Decision:** End each new article with a native Research notes disclosure
+and a link to it near the lead. Apply the pattern to recent articles with
+linked research. Include a worked check, assumptions, limits and source links.
+Use an interactive calculator where readers benefit from varying an input.
+
+**Why:** Readers can reproduce an estimate or inspect the evidence without
+interrupting the main argument.
+
+**Consequences:** Writers maintain the public notes in Markdown alongside
+the article. Existing source tables can move inside the disclosure. The
+private research record stays separate under D-008. Check deep links, mobile
+layout and any interactive results in the production preview.
+
+**Details:** [Research notes](design-system.md#research-notes)
+
+## D-017 - Make research notes discoverable by tag
+
+**Status:** Accepted
+
+**Decision:** Derive the Research tag from the public notes disclosure and
+place it first. Link it to the exact search filter and keep that option
+available whenever any article has notes.
+
+**Why:** Readers can find articles with worked checks and sources even when
+the topic is rare. The public block is the authority for the tag.
+
+**Consequences:** Adding or removing notes updates the tag at build time.
+Search links preserve the selected topic and any text query.
+
+**Details:** [Research notes](design-system.md#research-notes)

@@ -22,6 +22,8 @@ description: "A practical architecture for turning private video into searchable
 - Use a separate embedding model and combine semantic retrieval with exact keyword search.
 - The caveat: LFM3 was released on 27 October 2026. Runtime support is changing and production evidence is still limited.
 
+[See the sampling example and research notes](#research-notes)
+
 <figure class="article-figure">
   <img src="/assets/images/original/2026/10/private-video-search-lfm3-vl-2b-ollama/private-video-search.svg" alt="Video scenes being converted into time-coded entries in a private search index" width="960" height="540" />
   <figcaption>LFM3-VL adds visual meaning. The surrounding system supplies segmentation, audio transcription, embeddings, permissions and retrieval.</figcaption>
@@ -321,7 +323,20 @@ The model earns its place only if it improves relevant time-coded retrieval enou
 
 *Evidence and runtime support checked on 28 October 2026. LFM3-VL and its integrations were newly released and may change quickly.*
 
+<details id="research-notes">
+<summary><strong>Research notes</strong> <span>Frame sampling, retrieval checks and sources</span></summary>
+
+### Which events does sampling miss?
+
+At two frames per second, the 42-minute example yields 42 x 60 x 2 = 5,040 frames. Sampling once every five seconds yields 504. A warning light that flashes from 12.1 to 12.9 seconds would appear in the frame at 12.5 seconds and fall between the slower samples at 10 and 15 seconds.
+
+To test the trade-off, label brief events in a small set of clips. Run both sampling rates against the same clips and count how many events appear in at least one sampled frame. Then check whether the search returns the correct time range. This distinguishes a missed frame from a retrieval error.
+
+The model card and the Ollama package describe different input paths. The comparison uses the package listing from 28 October 2026. Check the installed version before deciding where to extract frames.
+
 ## Sources and further reading
+
+<div class="research-sources">
 
 | External source | What it supports |
 | --- | --- |
@@ -334,3 +349,6 @@ The model earns its place only if it improves relevant time-coded retrieval enou
 | [Elastic hybrid search](https://www.elastic.co/docs/solutions/search/hybrid-search) | Combining lexical and vector results with RRF |
 | [OWASP vector and embedding weaknesses](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/) | Access control, partitioning and vector-store security |
 | [LFM Open License v1.0](https://www.liquid.ai/lfm-license) | Commercial-use threshold and licence terms |
+
+</div>
+</details>
