@@ -29,7 +29,18 @@ The simplest way to read the connection diagram is to follow two paths from the 
   <figcaption>Household power paths, drawn from the supplied connection diagram and Microtek's manual. A licensed electrical contractor must design and test the fixed wiring.</figcaption>
 </figure>
 
-The important distinction is between the incoming supply and the backed-up circuits. Both can appear in the same distribution enclosure. Microtek explicitly warns against connecting the UPS output to the incoming utility supply or a generator. A licensed contractor should verify isolation, earthing, neutral arrangements and protection in both supply states. [Microtek manual, pages 14, 22 and 24](https://cms.microtek.in/upload/usermanual/MANUAL-I-Lithium-Wifi-3000-SW-Common--V1-1788555316661.pdf#page=14) and [Indian electrical safety regulations, sections 31, 43 and 44](https://www.cea.nic.in/api/dashboardReports/view-pdf/en/b12a2548-6ac3-43f1-bca4-c205013d6df5).
+### Detailed connection diagram
+
+The installation drawing shows the grid input marked N and L, the earth terminal on the left and the distribution box terminal strip on the right. The curved cord runs from the mains socket to the UPS AC input. The separate output path runs up to the branch marked Ln. The two small arches show where the neutral line crosses other conductors without joining them.
+
+<figure class="article-figure article-figure-detail">
+  <a href="/assets/images/original/2026/12/microtek-i-lithium-wifi-3000-home-ups/microtek-3000-connection-diagram.svg">
+    <img src="/assets/images/original/2026/12/microtek-i-lithium-wifi-3000-home-ups/microtek-3000-connection-diagram.svg" width="1080" height="1060" loading="lazy" alt="Open the detailed Microtek connection diagram. The mains socket feeds the AC input, and the separate AC output runs to Ln on the breaker row. Two bridges mark crossings in the neutral path." />
+  </a>
+  <figcaption>Redrawn from the supplied installation photograph. Select the diagram to open the full-size SVG. Colours distinguish the paths in the drawing.</figcaption>
+</figure>
+
+The drawing shows the layout of the connections. A licensed contractor must verify the actual circuit arrangement, isolation, earthing and protection in both supply states. Microtek explicitly warns against connecting the UPS output to the incoming utility supply or a generator. [Microtek manual, pages 14, 22 and 24](https://cms.microtek.in/upload/usermanual/MANUAL-I-Lithium-Wifi-3000-SW-Common--V1-1788555316661.pdf#page=14) and [Indian electrical safety regulations, sections 31, 43 and 44](https://www.cea.nic.in/api/dashboardReports/view-pdf/en/b12a2548-6ac3-43f1-bca4-c205013d6df5).
 
 ## What changes when the grid fails?
 

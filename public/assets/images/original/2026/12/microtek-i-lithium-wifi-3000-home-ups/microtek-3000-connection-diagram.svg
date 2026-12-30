@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1060" viewBox="0 0 1080 1060" role="img" aria-labelledby="title description">
+  <title id="title">Microtek 3000 installation connection diagram</title>
+  <desc id="description">Redrawn from the supplied photograph. Grid N and L enter the first two poles. The left earth terminal and mains supply lead to the socket. Its cord goes to AC input on the UPS. The separate AC output goes to the branch marked Ln. The neutral path crosses two lines with bridges. The side panel shows the fan, input breaker, mode rocker, battery switch and vents. Qualified installation only.</desc>
+  <defs>
+    <g id="screw">
+      <circle r="8" fill="#435767"/>
+      <path d="M-5 5L5 -5" stroke="#fff" stroke-width="2.5"/>
+    </g>
+    <g id="pole">
+      <rect width="48" height="114" fill="#fff" stroke="#263b4b" stroke-width="2.5"/>
+      <rect y="33" width="48" height="48" fill="#e1e9ed" stroke="#263b4b" stroke-width="2.5"/>
+      <use href="#screw" x="24" y="17"/>
+      <use href="#screw" x="24" y="97"/>
+      <path d="M15 41H33V61H40V74H8V61H15Z" fill="#263b4b"/>
+    </g>
+    <g id="terminals">
+      <rect width="168" height="30" rx="3" fill="#263b4b"/>
+      <g fill="#f7fafb">
+        <circle cx="14" cy="15" r="7"/>
+        <circle cx="42" cy="15" r="7"/>
+        <circle cx="70" cy="15" r="7"/>
+        <circle cx="98" cy="15" r="7"/>
+        <circle cx="126" cy="15" r="7"/>
+        <circle cx="154" cy="15" r="7"/>
+      </g>
+    </g>
+    <g id="fan-sector" fill="none" stroke="#516879" stroke-width="3.4" stroke-linecap="round">
+      <path d="M4 -28Q28 -25 28 -4M4 -38Q38 -35 38 -4M4 -48Q48 -45 48 -4M4 -58Q58 -55 58 -4"/>
+      <path d="M12 -24L32 -50M19 -19L46 -40M24 -12L54 -25" stroke-width="2"/>
+    </g>
+    <g id="vent-column" stroke="#5b7282" stroke-width="4" stroke-linecap="round">
+      <path d="M0 16L17 0M0 30L17 14M0 44L17 28M0 58L17 42M0 72L17 56M0 86L17 70M0 100L17 84M0 114L17 98M0 128L17 112M0 142L17 126M0 156L17 140M0 170L17 154M0 184L17 168"/>
+    </g>
+    <linearGradient id="panel" x2="1" y2="0">
+      <stop stop-color="#e8eef2"/>
+      <stop offset=".12" stop-color="#fdfefe"/>
+      <stop offset="1" stop-color="#e4ebf0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1060" fill="#f7fafb"/>
+  <g font-family="system-ui, sans-serif" fill="#1b303f">
+    <rect width="1080" height="76" fill="#203849"/>
+    <text x="36" y="49" fill="#fff" font-size="34" font-weight="700">Microtek 3000 connection diagram</text>
+    <text x="1044" y="47" text-anchor="end" fill="#d8f2f2" font-size="23" font-weight="600">Qualified installation only</text>
+
+    <!-- Incoming pair and the eight outgoing positions visible in the photograph. -->
+    <g text-anchor="middle" font-size="24" font-weight="650">
+      <text x="368" y="129">Input grid supply</text>
+      <text x="326" y="201">N</text>
+      <text x="374" y="201">L</text>
+      <text x="440" y="176">L1</text>
+      <text x="488" y="176">L2</text>
+      <text x="536" y="176">L3</text>
+      <text x="584" y="176">L4</text>
+      <text x="776" y="176" fill="#076c77">Ln</text>
+      <text x="164" y="195">Earth terminal</text>
+      <text x="952" y="171">Distribution box</text>
+      <text x="952" y="203" font-weight="500" font-size="21">Neutral strip</text>
+    </g>
+    <g stroke="#263b4b" stroke-width="7" fill="none">
+      <path d="M344 147V216M392 147V216"/>
+      <path d="M440 186V216M488 186V216M536 186V216M584 186V216M632 186V216M680 186V216M728 186V216M776 186V216"/>
+      <path d="M617 168H647M665 168H695M713 168H743"/>
+      <path d="M122 208V253M910 230V253M938 230V253M966 230V253M994 230V253M1022 230V253"/>
+    </g>
+    <use href="#terminals" x="80" y="253"/>
+    <use href="#terminals" x="868" y="253"/>
+    <g transform="translate(320 216)">
+      <use href="#pole"/>
+      <use href="#pole" x="48"/>
+      <use href="#pole" x="96"/>
+      <use href="#pole" x="144"/>
+      <use href="#pole" x="192"/>
+      <use href="#pole" x="240"/>
+      <use href="#pole" x="288"/>
+      <use href="#pole" x="336"/>
+      <use href="#pole" x="384"/>
+      <use href="#pole" x="432"/>
+      <rect x="9" y="60" width="78" height="15" rx="2" fill="#263b4b"/>
+      <rect x="432" width="48" height="114" fill="none" stroke="#087286" stroke-width="4"/>
+    </g>
+
+    <!-- The two small arches in the neutral path represent crossings. -->
+    <g fill="none" stroke-width="7" stroke-linejoin="round">
+      <path d="M150 283V480" stroke="#387458"/>
+      <path d="M392 330V418H260V480" stroke="#364c60"/>
+      <path d="M776 330V424H562V455" stroke="#087286"/>
+      <path d="M205 480V367H376C376 346 408 346 408 367H760C760 346 792 346 792 367H882V283" stroke="#f7fafb" stroke-width="15"/>
+      <path d="M344 330V367M205 480V367H376C376 346 408 346 408 367H760C760 346 792 346 792 367H882V283" stroke="#526c83"/>
+    </g>
+    <circle cx="344" cy="367" r="8" fill="#526c83"/>
+
+    <!-- Mains outlet, plug and switch. -->
+    <text x="88" y="456" font-size="25" font-weight="700">Mains input supply</text>
+    <rect x="88" y="480" width="262" height="166" rx="5" fill="#fff" stroke="#263b4b" stroke-width="5"/>
+    <g font-size="23" font-weight="700" text-anchor="middle">
+      <text x="191" y="515">E</text>
+      <text x="119" y="584">N</text>
+      <text x="261" y="584">L</text>
+    </g>
+    <rect x="145" y="526" width="92" height="89" rx="17" fill="#31495a"/>
+    <rect x="281" y="526" width="45" height="90" rx="3" fill="#263b4b"/>
+    <path d="M286 532H321V568H286Z" fill="#60778a"/>
+
+    <!-- Side view of the UPS, with separate input and output ports. -->
+    <g stroke="#435767" stroke-width="2.5">
+      <rect x="475" y="508" width="40" height="470" rx="4" fill="#d4dfe5"/>
+      <rect x="510" y="455" width="290" height="575" rx="4" fill="url(#panel)"/>
+      <path d="M510 483H800M510 1001H800M476 463H510M476 1022H510" fill="none"/>
+      <rect x="528" y="520" width="68" height="83" rx="3" fill="#fff"/>
+      <circle cx="626" cy="543" r="13" fill="#e0e9ee"/>
+      <circle cx="626" cy="543" r="8" fill="#263b4b"/>
+      <rect x="579" y="719" width="150" height="60" rx="3" fill="#f8fafb"/>
+    </g>
+    <g fill="#263b4b">
+      <circle cx="562" cy="537" r="8"/>
+      <circle cx="562" cy="555" r="5"/>
+      <circle cx="542" cy="577" r="7"/>
+      <circle cx="582" cy="577" r="7"/>
+      <circle cx="547" cy="591" r="4"/>
+      <circle cx="577" cy="591" r="4"/>
+    </g>
+    <g fill="none" stroke="#087286" stroke-width="7" stroke-linejoin="round">
+      <path d="M562 455V577M542 577H582"/>
+    </g>
+    <path d="M191 615C191 716 626 725 626 543" fill="none" stroke="#263b4b" stroke-width="9" stroke-linecap="round"/>
+    <g transform="translate(721 557)">
+      <circle r="63" stroke="#536c7e" stroke-width="2" fill="#fff"/>
+      <use href="#fan-sector"/>
+      <use href="#fan-sector" transform="rotate(90)"/>
+      <use href="#fan-sector" transform="rotate(180)"/>
+      <use href="#fan-sector" transform="rotate(270)"/>
+      <circle r="24" fill="#e3ebef" stroke="#516879" stroke-width="2"/>
+      <g fill="#435767">
+        <circle cx="-57" cy="-57" r="4"/>
+        <circle cx="57" cy="-57" r="4"/>
+        <circle cx="-57" cy="57" r="4"/>
+        <circle cx="57" cy="57" r="4"/>
+      </g>
+    </g>
+    <g fill="#fff" stroke="#435767" stroke-width="2.5">
+      <circle cx="494" cy="564" r="5"/>
+      <circle cx="494" cy="747" r="5"/>
+      <circle cx="494" cy="930" r="5"/>
+      <circle cx="626" cy="657" r="13"/>
+      <rect x="672" y="638" width="36" height="48" rx="3"/>
+      <rect x="736" y="650" width="39" height="24" rx="3"/>
+      <path d="M678 644H702V674H678ZM678 675H702V681H678ZM742 655H755V669H742Z" fill="#c3d3dd"/>
+    </g>
+    <g transform="translate(546 813)">
+      <use href="#vent-column"/>
+      <use href="#vent-column" x="34"/>
+      <use href="#vent-column" x="68"/>
+      <use href="#vent-column" x="102"/>
+      <use href="#vent-column" x="136"/>
+      <use href="#vent-column" x="170"/>
+      <use href="#vent-column" x="204"/>
+    </g>
+    <g font-size="20" font-weight="650">
+      <text x="582" y="510" fill="#076c77">AC output</text>
+      <text x="620" y="527" font-size="16">AC input</text>
+      <text x="820" y="461">UPS side panel</text>
+      <text x="849" y="549">Cooling fan</text>
+      <text x="849" y="650">Battery switch</text>
+      <text x="849" y="705">UPS / bypass</text>
+      <text x="849" y="759">Input breaker</text>
+      <text x="849" y="912">Air vents</text>
+    </g>
+    <g fill="none" stroke="#6c8393" stroke-width="2">
+      <path d="M783 557H838V542H844"/>
+      <path d="M775 662H824V644H840"/>
+      <path d="M690 686V699H840"/>
+      <path d="M626 670V712H802V753H840"/>
+      <path d="M768 905H840"/>
+    </g>
+    <g font-size="23" font-weight="600">
+      <text x="61" y="763">Connection paths</text>
+      <text x="130" y="816">AC input cord</text>
+      <text x="130" y="864" fill="#076c77">AC output to Ln</text>
+      <text x="130" y="912">Crossing without a joint</text>
+      <text x="130" y="960">Connected junction</text>
+    </g>
+    <g fill="none" stroke-width="7">
+      <path d="M61 808H110" stroke="#263b4b"/>
+      <path d="M61 856H110" stroke="#087286"/>
+      <path d="M85 880V924" stroke="#364c60"/>
+      <path d="M61 904H71C71 886 99 886 99 904H110" stroke="#f7fafb" stroke-width="14"/>
+      <path d="M61 904H71C71 886 99 886 99 904H110M61 952H110M85 932V952" stroke="#526c83"/>
+    </g>
+    <circle cx="85" cy="952" r="8" fill="#526c83"/>
+    <text x="61" y="1010" font-size="19" fill="#455e70">Colours distinguish paths in the drawing.</text>
+  </g>
+</svg>

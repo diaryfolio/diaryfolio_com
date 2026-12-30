@@ -197,6 +197,8 @@ nav a[aria-current="page"] { text-decoration: underline; text-decoration-color: 
 }
 .prose .article-figure { margin: 2.3rem auto 1rem; text-align: center; }
 .prose .article-figure img { margin: 0 auto .5rem; max-height: 25rem; object-fit: contain; }
+.prose .article-figure-detail a { display: block; border-radius: 7px; }
+.prose .article-figure-detail img { width: 100%; max-height: none; }
 .prose .article-figure figcaption { color: var(--muted); font-size: .76rem; }
 .prose .mermaid-figure { background: #fff; border: 1px solid var(--line); border-radius: 8px; color: #18232c; margin: 1.7rem 0; min-height: 12rem; overflow-x: auto; padding: 1rem; }
 .prose .mermaid-figure.is-loading { align-items: center; display: flex; justify-content: center; }

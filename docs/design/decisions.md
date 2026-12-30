@@ -279,3 +279,17 @@ The collection validates topic choices. Add a topic when it describes a
 distinct group of articles and document the change.
 
 **Details:** [Article topics](design-system.md#article-topics)
+
+## D-020 - Let readers enlarge detailed diagrams
+
+**Status:** Accepted
+
+**Decision:** Give detailed drawings the full reading-column width and link
+them to the original SVG. Keep the compact overview first when an article
+uses both views.
+
+**Why:** Small terminal labels and conductor crossings need more space than
+the standard figure height allows. A standalone SVG supports browser zoom
+on phones and desktops.
+
+**Details:** [Cards and images](design-system.md#cards-and-images)

@@ -153,6 +153,11 @@ both themes at desktop and phone widths.
 - Thumbnails are decorative because the linked title already names the destination.
 - Cards without an image retain the same textual hierarchy without an empty placeholder.
 - Full article images are width-constrained, bordered, and allowed to preserve their natural aspect ratio.
+- For a detailed technical drawing, use `article-figure article-figure-detail`
+  to let the image fill the reading column at its natural aspect ratio.
+  Link the image to the standalone SVG for zooming and include a visible
+  caption explaining how to open it. Keep the overview first when it
+  provides the article card thumbnail.
 - Article video embeds use the reusable `article-video` class so a 16:9 player fills the reading column without overflowing or becoming too tall on small screens. Prefer privacy-enhanced provider URLs when available.
 - New articles do not require a raster hero. An accessible, repository-owned
   static SVG is preferred when a diagram communicates the subject as well as
