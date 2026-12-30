@@ -218,6 +218,8 @@ workflow so a deployment uses the current unit.
 and a link to it near the lead. Apply the pattern to recent articles with
 linked research. Include a worked check, assumptions, limits and source links.
 Use an interactive calculator where readers benefit from varying an input.
+Calculators share form controls and layout. The article loads the relevant
+calculation only when its form is present.
 
 **Why:** Readers can reproduce an estimate or inspect the evidence without
 interrupting the main argument.
@@ -228,6 +230,21 @@ private research record stays separate under D-008. Check deep links, mobile
 layout and any interactive results in the production preview.
 
 **Details:** [Research notes](design-system.md#research-notes)
+
+## D-019 - Reserve Git operations and publication for the owner
+
+**Status:** Accepted
+
+**Decision:** Agents edit and validate files in the owner's current checkout.
+Only the owner creates or switches branches and worktrees, stages changes,
+commits, pushes, manages pull requests, merges or triggers deployment.
+
+**Why:** The owner decides which changes enter each release.
+
+**Consequences:** Agents report local results and leave changes unstaged.
+The owner controls when changes reach the existing Pages workflow.
+
+**Details:** [GitHub Pages with Cloudflare DNS](github-pages-cloudflare.md)
 
 ## D-017 - Make research notes discoverable by tag
 
@@ -244,3 +261,35 @@ the topic is rare. The public block is the authority for the tag.
 Search links preserve the selected topic and any text query.
 
 **Details:** [Research notes](design-system.md#research-notes)
+
+## D-018 - Use a compact, linked topic vocabulary
+
+**Status:** Accepted
+
+**Decision:** Use one or two editorial topics per article from the shared
+vocabulary. Keep the automatic Research tag from D-017. Link every visible
+tag to the exact search filter and list all active topics in the selector.
+
+**Why:** Repeated spellings, generic labels and one-off phrases made related
+articles hard to find. A small set of consistent names gives readers a
+predictable way to browse the archive.
+
+**Consequences:** Writers can supply optional search terms for useful aliases.
+The collection validates topic choices. Add a topic when it describes a
+distinct group of articles and document the change.
+
+**Details:** [Article topics](design-system.md#article-topics)
+
+## D-020 - Let readers enlarge detailed diagrams
+
+**Status:** Accepted
+
+**Decision:** Give detailed drawings the full reading-column width and link
+them to the original SVG. Keep the compact overview first when an article
+uses both views.
+
+**Why:** Small terminal labels and conductor crossings need more space than
+the standard figure height allows. A standalone SVG supports browser zoom
+on phones and desktops.
+
+**Details:** [Cards and images](design-system.md#cards-and-images)

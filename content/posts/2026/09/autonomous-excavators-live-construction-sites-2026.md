@@ -6,9 +6,7 @@ research_id: "AR_1006"
 author: "df"
 labels:
   - "Robotics"
-  - "Construction"
-  - "Autonomous Systems"
-  - "Infrastructure"
+search_terms: ["Autonomous Systems"]
 description: "Bedrock says operator-out excavators are working on three US projects. Here is the deployment ladder, safety claim and data still missing."
 ---
 

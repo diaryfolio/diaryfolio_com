@@ -6,9 +6,8 @@ legacy_url: "/2025/08/scaling-great-workflow-system-n8n-on.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-2222702042262127504"
 author: "df"
 labels:
-  - "n8n"
-  - "kubernetes"
-  - "helm"
+  - "Kubernetes"
+  - "DevOps & Automation"
 ---
 
 <p><strong>n8n</strong> is an extendable workflow automation tool that empowers teams to connect APIs, services, and data pipelines with ease. While it's a breeze to get started locally, deploying n8n on Kubernetes unlocks a new level of scalability, resilience, and automation — especially when using <strong>Helm</strong> to manage the lifecycle.</p>

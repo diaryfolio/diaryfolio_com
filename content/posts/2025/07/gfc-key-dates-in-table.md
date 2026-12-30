@@ -6,9 +6,7 @@ legacy_url: "/2025/07/gfc-key-dates-in-table.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-3393444120262258957"
 author: "Kk"
 labels:
-  - "Google"
-  - "Data"
-  - "Finance"
+  - "Finance & Economics"
 ---
 
 <p class="article-lead">A concise timeline of the S&amp;P 500 during the Global Financial Crisis, from the October 2007 peak through the March 2009 low.</p>

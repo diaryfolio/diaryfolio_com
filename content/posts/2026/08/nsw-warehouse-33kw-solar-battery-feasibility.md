@@ -5,10 +5,9 @@ legacy_url: "/2026/08/nsw-warehouse-33kw-solar-battery-feasibility.html"
 research_id: "AR_1003"
 author: "df"
 labels:
-  - "Energy Storage"
-  - "Solar"
-  - "Australia"
-  - "Business"
+  - "Batteries"
+  - "Infrastructure"
+search_terms: ["Energy Storage"]
 description: "A practical NSW warehouse battery guide covering interval data, 22-200 kWh sizing, commercial products, incentives, payback, safety, and grid approval."
 ---
 

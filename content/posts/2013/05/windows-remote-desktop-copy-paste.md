@@ -6,11 +6,7 @@ legacy_url: "/2013/05/windows-remote-desktop-copy-paste.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-8088825731061443463"
 author: "df"
 labels:
-  - "remote desktop copy paste not working"
-  - "remote desktop"
-  - "rdpclip"
-  - "Technology"
-  - "copy-paste issue"
+  - "Windows"
 ---
 
 <div dir="ltr" trbidi="on">

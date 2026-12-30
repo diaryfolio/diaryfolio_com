@@ -5,10 +5,8 @@ legacy_url: "/2026/09/passkeys-webauthn-how-they-work.html"
 research_id: "AR_1021"
 author: "df"
 labels:
+  - "Identity & Access"
   - "Security"
-  - "Identity"
-  - "Passkeys"
-  - "Web Development"
 description: "How WebAuthn passkey registration and authentication work, what the server stores and what account recovery must still solve."
 ---
 

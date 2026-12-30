@@ -6,10 +6,8 @@ legacy_url: "/2016/12/de-monetization-and-impact-on-general.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-2543659823518868820"
 author: "df"
 labels:
-  - "financial times"
-  - "houseprices"
-  - "demonetisation"
-  - "cashless"
+  - "Finance & Economics"
+search_terms: ["Cashless"]
 ---
 
 <div dir="ltr" trbidi="on">

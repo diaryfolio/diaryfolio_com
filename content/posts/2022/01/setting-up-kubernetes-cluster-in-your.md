@@ -6,11 +6,8 @@ legacy_url: "/2022/01/setting-up-kubernetes-cluster-in-your.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-3529203906608356189"
 author: "df"
 labels:
-  - "kubernetes"
-  - "k8s"
-  - "minikube"
-  - "k3s"
-  - "home-lab"
+  - "Kubernetes"
+search_terms: ["K8s", "Home lab"]
 ---
 
 <h2>Summary</h2><p>Kubernetes&nbsp;is the future of&nbsp;automating deployment, scaling, and management of containerised applications which makes development of projects easier and portable. Additionally setting up such an environment within your local lab environment makes it easy to deploy and test out softwares at unprecedented pace.</p><p>You might have already setup Kubernetes&nbsp;in your laptop and must have used <i>minikube</i> to do so. But what if you want to setup it in your remote home lab? For instance i've got various DELL server (<i>lab_server</i>) running in my home lab and don't want my laptop to bear the pain of Kubernetes, but outsource the workloads to my&nbsp;<i>lab_server</i>&nbsp;while administering from <i>laptop</i></p><p></p><div class="separator"><br /></div><i><a href="https://k3s.io/" target="_blank">k3s</a> </i>is a lightweight alternative and <a href="https://github.com/alexellis/k3sup" target="_blank">k3sup</a> will automate such an installation into your&nbsp;<i>lab_server</i>&nbsp;and pair your <i>laptop</i> with it<p></p><h2>Pre-Reqs</h2><p></p><ul><li>Understanding of Kubernetes</li><li>sudo permission on your home lab and connectivity from your laptop</li><li>https://github.com/alexellis/k3sup</li><li>Add <i>lab_server</i> to <i>/etc/hosts </i>file of your <i>laptop</i></li></ul><p></p><h2>Steps</h2><h3>Steps in <i>lab_server</i></h3><p></p><ul><li>Create a dedicated user (eg: <i>k3user</i>) in <i>lab_server </i>with sudo permission</li><li>Ensure&nbsp;<i>k3user </i>can sudo without password prompt by following below step</li></ul><pre><code class="shell">sudo su - 

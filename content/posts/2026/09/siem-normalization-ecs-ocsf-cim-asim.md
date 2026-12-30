@@ -6,9 +6,8 @@ research_id: "AR_1015"
 author: "df"
 labels:
   - "SIEM"
-  - "Cybersecurity"
-  - "Data Engineering"
-  - "Schema"
+  - "Logging & Observability"
+search_terms: ["Cybersecurity"]
 description: "A technical comparison of ECS, OCSF, Splunk CIM and Microsoft ASIM using one authentication event and an ingest-vs-query normalization decision."
 ---
 

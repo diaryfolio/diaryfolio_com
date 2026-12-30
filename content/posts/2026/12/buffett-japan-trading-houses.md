@@ -4,8 +4,6 @@ date: "2026-12-02T00:00:00.000Z"
 legacy_url: "/2026/12/buffett-japan-trading-houses.html"
 author: "df"
 labels:
-  - "Finance"
-  - "Japan"
   - "Investing"
 description: "What Berkshire saw in Japan's five trading houses, how cheap yen debt changed the returns, and why the deal says little about Japanese stocks as a whole."
 ---

@@ -6,9 +6,7 @@ research_id: "AR_1012"
 author: "df"
 labels:
   - "SIEM"
-  - "Data Engineering"
-  - "Logging"
-  - "Time"
+  - "Logging & Observability"
 description: "A practical timestamp model for source time, observed time and ingest time, with clock-skew handling and latency calculations."
 ---
 

@@ -14,6 +14,11 @@ Cloudflare remains the registrar/DNS and security control plane. GitHub Pages be
 2. GitHub Actions uses Node.js 24, installs the locked dependencies with `npm ci`, and runs `npm run build`.
 3. The workflow uploads `dist/` as the Pages artifact.
 4. GitHub deploys the artifact to the `github-pages` environment.
+
+The owner controls the Git operations and publication that start this
+workflow. Agents prepare and verify files locally in the supplied checkout.
+Only the owner handles branches, commits, pull requests, pushes, merges and
+deployment triggers. The existing GitHub Pages workflow carries out deployment.
 5. `public/CNAME` is copied into the artifact as a record of the intended domain; the `diaryfolio.com` value configured in **Settings → Pages** is authoritative.
 
 `node_modules/` and `dist/` are build artifacts and are ignored by `.gitignore`; they are never versioned. The locked `npm ci` plus `npm run build` steps in the workflow are the only producer of `dist/`, so every deployment reflects an installed, reproducible build.

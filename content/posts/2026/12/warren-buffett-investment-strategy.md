@@ -4,9 +4,7 @@ date: "2026-12-02T07:00:00.000Z"
 legacy_url: "/2026/12/warren-buffett-investment-strategy.html"
 author: "df"
 labels:
-  - "Finance"
   - "Investing"
-  - "Berkshire Hathaway"
 description: "A $10,000 investment in Berkshire Hathaway at the start of 1980 grew to about $23.5 million by the end of 2025. See the returns, the S&P 500 comparison, and how Buffett invested."
 ---
 

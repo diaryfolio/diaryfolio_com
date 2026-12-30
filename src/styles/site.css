@@ -81,10 +81,8 @@ nav a[aria-current="page"] { text-decoration: underline; text-decoration-color: 
 .post-card > p:not(.eyebrow):not(.tags), .result-card > p:not(.eyebrow):not(.tags) { color: var(--muted); font-size: .86rem; margin: 0; }
 .post-card .tags, .result-card .tags { margin-top: auto; padding-top: 1rem; }
 .tags { display: flex; flex-wrap: wrap; gap: .3rem; margin: .8rem 0 0; }
-.tags :is(span, a) { background: var(--soft); border: 1px solid var(--line); border-radius: 4px; color: var(--accent); font-family: var(--mono); font-size: .62rem; font-weight: 650; line-height: 1.35; padding: .12rem .4rem; }
-.tags a { text-decoration: none; border-color: var(--accent); }
-.tags a:hover { text-decoration: underline; }
-.tags .tag-more { color: var(--muted); }
+.tags a { background: var(--soft); border: 1px solid var(--line); border-radius: 4px; color: var(--accent); font-family: var(--mono); font-size: .7rem; font-weight: 650; line-height: 1.35; padding: .25rem .5rem; text-decoration: none; }
+.tags a:hover, .tags a:focus-visible { border-color: var(--accent); text-decoration: underline; }
 
 .article { padding: 3.8rem 0; }
 .article header { margin: 0 auto 2.4rem; max-width: 780px; }
@@ -123,26 +121,26 @@ nav a[aria-current="page"] { text-decoration: underline; text-decoration-color: 
 .prose #research-notes > table { width: calc(100% - 2.4rem); }
 .prose #research-notes dt { font-weight: 700; margin-top: 1rem; }
 .prose #research-notes dd { margin: .2rem 0 0; }
-#pack-calculator {
+.research-calculator {
   background: var(--soft);
   border-radius: 7px;
   padding: 1rem;
   font-size: .88rem;
   line-height: 1.5;
 }
-#pack-calculator fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
-#pack-calculator legend { padding: 0; margin-bottom: .45rem; font-weight: 650; }
-#pack-calculator .choices, #pack-calculator .inputs {
+.research-calculator fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.research-calculator legend { padding: 0; margin-bottom: .45rem; font-weight: 650; }
+.research-calculator .choices, .research-calculator .inputs {
   display: grid;
   gap: .7rem;
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
-#pack-calculator .inputs {
+.research-calculator .inputs {
   grid-template-columns: repeat(2, minmax(0, 1fr)) auto;
   align-items: end;
-  margin-top: 1rem;
 }
-#pack-calculator button, #pack-calculator input {
+.research-calculator fieldset + .inputs { margin-top: 1rem; }
+.research-calculator button, .research-calculator input {
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: 6px;
@@ -151,34 +149,34 @@ nav a[aria-current="page"] { text-decoration: underline; text-decoration-color: 
   font: inherit;
   min-height: 44px;
 }
-#pack-calculator button { cursor: pointer; font-weight: 650; }
-#pack-calculator button span { display: block; font-size: .8rem; font-weight: 400; }
-#pack-calculator button[aria-pressed="true"] {
+.research-calculator button { cursor: pointer; font-weight: 650; }
+.research-calculator button span { display: block; font-size: .8rem; font-weight: 400; }
+.research-calculator button[aria-pressed="true"] {
   background: var(--accent-hover);
   color: var(--card);
   border-color: var(--accent-hover);
 }
-#pack-calculator button:hover { border-color: var(--accent); }
-#pack-calculator input {
+.research-calculator button:hover { border-color: var(--accent); }
+.research-calculator input {
   width: 100%;
   margin-top: .35rem;
   font-family: var(--mono);
   font-size: 1rem;
 }
-#pack-calculator :focus-visible {
+.research-calculator :focus-visible {
   outline: 3px solid var(--accent);
   outline-offset: 3px;
 }
-#pack-calculator input:invalid { border-color: var(--signal); }
-#pack-calculator output {
+.research-calculator input:invalid { border-color: var(--signal); }
+.research-calculator output {
   display: block;
   margin-top: 1.1rem;
   padding-top: .9rem;
   border-top: 1px solid var(--line);
 }
-#pack-calculator .metric { display: flex; justify-content: space-between; gap: .4rem; flex-wrap: wrap; }
-#pack-calculator .metric strong { font-family: var(--mono); }
-#pack-calculator .track {
+.research-calculator .metric { display: flex; justify-content: space-between; gap: .4rem; flex-wrap: wrap; }
+.research-calculator .metric strong { font-family: var(--mono); }
+.research-calculator .track {
   display: block;
   height: .5rem;
   margin: .28rem 0 .75rem;
@@ -186,19 +184,21 @@ nav a[aria-current="page"] { text-decoration: underline; text-decoration-color: 
   border-radius: 5px;
   overflow: hidden;
 }
-#pack-calculator .track span { display: block; height: 100%; background: var(--accent); }
-#pack-calculator #tesla-bar { background: var(--signal); }
-#pack-calculator #comparison { display: block; font-size: 1rem; font-weight: 700; margin-top: 1rem; }
-#pack-calculator #volume { display: block; margin-top: .35rem; }
-#pack-calculator #input-error { color: var(--signal); }
+.research-calculator .track span { display: block; height: 100%; background: var(--accent); }
+.research-calculator #tesla-bar { background: var(--signal); }
+.research-calculator #comparison, .research-calculator #runtime-result { display: block; font-size: 1rem; font-weight: 700; margin-top: 1rem; }
+.research-calculator #volume { display: block; margin-top: .35rem; }
+.research-calculator [role="alert"] { color: var(--signal); }
 @media (max-width: 540px) {
-  #pack-calculator { padding: .8rem; }
-  #pack-calculator .inputs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  #pack-calculator button[type="reset"] { grid-column: 1 / -1; }
-  #pack-calculator button { padding: .45rem .25rem; }
+  .research-calculator { padding: .8rem; }
+  .research-calculator .inputs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .research-calculator button[type="reset"] { grid-column: 1 / -1; }
+  .research-calculator button { padding: .45rem .25rem; }
 }
 .prose .article-figure { margin: 2.3rem auto 1rem; text-align: center; }
 .prose .article-figure img { margin: 0 auto .5rem; max-height: 25rem; object-fit: contain; }
+.prose .article-figure-detail a { display: block; border-radius: 7px; }
+.prose .article-figure-detail img { width: 100%; max-height: none; }
 .prose .article-figure figcaption { color: var(--muted); font-size: .76rem; }
 .prose .mermaid-figure { background: #fff; border: 1px solid var(--line); border-radius: 8px; color: #18232c; margin: 1.7rem 0; min-height: 12rem; overflow-x: auto; padding: 1rem; }
 .prose .mermaid-figure.is-loading { align-items: center; display: flex; justify-content: center; }

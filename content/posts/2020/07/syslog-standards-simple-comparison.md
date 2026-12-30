@@ -6,9 +6,7 @@ legacy_url: "/2020/07/syslog-standards-simple-comparison.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-3661013180628124374"
 author: "Kk"
 labels:
-  - "data science"
-  - "syslog"
-  - "big data"
+  - "Logging & Observability"
 ---
 
 <h2>Syslog Standards: A simple Comparison between RFC3164 (old format) &amp; RFC5424 (new format)</h2>Though syslog standards have been for quite long time, lot of people still

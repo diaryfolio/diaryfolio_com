@@ -5,10 +5,7 @@ legacy_url: "/2026/09/high-cardinality-logging-loki-elasticsearch.html"
 research_id: "AR_1017"
 author: "df"
 labels:
-  - "Loki"
-  - "Elasticsearch"
-  - "Data Engineering"
-  - "Operations"
+  - "Logging & Observability"
 description: "How label combinations create Loki streams and dynamic keys create Elasticsearch mapping explosion, with safer schema patterns."
 ---
 

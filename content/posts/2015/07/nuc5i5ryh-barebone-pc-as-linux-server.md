@@ -6,10 +6,8 @@ legacy_url: "/2015/07/nuc5i5ryh-barebone-pc-as-linux-server.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-7414615297456026898"
 author: "df"
 labels:
-  - "intel"
-  - "nuc"
-  - "centos"
-  - "vmware"
+  - "Linux & Unix"
+  - "Hardware"
 ---
 
 <div dir="ltr" trbidi="on">

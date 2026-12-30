@@ -5,10 +5,8 @@ legacy_url: "/2026/09/kaiwaka-supercritical-uv-wastewater-upgrade.html"
 research_id: "AR_1007"
 author: "df"
 labels:
-  - "Water Technology"
   - "Infrastructure"
-  - "New Zealand"
-  - "Environment"
+search_terms: ["Water Technology"]
 description: "Kaiwaka added a NZ-developed UV system for wet-weather flow. How the thin-sheet reactor works, what NZD 227,000 bought and what data is missing."
 ---
 

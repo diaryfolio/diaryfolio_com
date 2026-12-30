@@ -2,6 +2,9 @@
 
 DiaryFolio is a static Astro technical blog migrated from a Google Takeout Blogger export. It preserves the original `.html` article URLs and is designed to deploy to GitHub Pages at `https://diaryfolio.com`.
 
+The owner handles branching, commits, pull requests and deployment. Agents
+edit and validate files in the supplied checkout and leave them unstaged.
+
 ## Run locally
 
 ```bash
@@ -29,6 +32,8 @@ For every new article, add [expandable Research notes](docs/design/design-system
 at the end and link to them near the start. The notes live in the article
 Markdown and include a worked check, assumptions and source links.
 The site adds the **Research** tag automatically from the notes disclosure.
+Choose one or two [article topics](docs/design/design-system.md#article-topics)
+for `labels`. Use optional `search_terms` for useful aliases and abbreviations.
 
 ## GitHub Pages deployment
 

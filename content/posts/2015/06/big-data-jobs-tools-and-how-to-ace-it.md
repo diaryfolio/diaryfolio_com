@@ -6,13 +6,7 @@ legacy_url: "/2015/06/big-data-jobs-tools-and-how-to-ace-it.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-3076443014505710854"
 author: "df"
 labels:
-  - "apache"
-  - "data science"
-  - "devops"
-  - "splunk"
-  - "learn big data"
-  - "hadoop"
-  - "big data"
+  - "Data Engineering"
 ---
 
 <div dir="ltr" trbidi="on">

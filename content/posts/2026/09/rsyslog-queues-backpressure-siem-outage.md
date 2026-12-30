@@ -5,10 +5,8 @@ legacy_url: "/2026/09/rsyslog-queues-backpressure-siem-outage.html"
 research_id: "AR_1009"
 author: "df"
 labels:
-  - "Operations"
-  - "Syslog"
+  - "Logging & Observability"
   - "SIEM"
-  - "Resilience"
 description: "How rsyslog main, ruleset and action queues behave during a SIEM outage, with capacity calculations, disk-assisted buffering and recovery tests."
 ---
 

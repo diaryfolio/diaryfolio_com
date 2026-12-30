@@ -15,8 +15,8 @@ The audit covers the Astro source, 113 migrated posts, generated production HTML
 | Medium | Homepage/search headings scaled to 5–6rem and mobile headings to 4.2rem. | The site read like an editorial showcase rather than a technical reference. | Top-level headings now cap at 2.85rem on desktop and 2.2rem on mobile. |
 | Medium | Duplicate mobile media queries overrode one another. | Fragile responsive behaviour. | Styles were consolidated into one deliberate mobile layout. |
 | Medium | Search embedded roughly 384 KB of post data directly in the HTML. | Slower HTML parsing and no independent caching. | Search data moved to a cacheable generated `search-index.json`; the UI initially shows 24 recent results. |
-| Medium | Cards could show every migrated label. | Dense, noisy cards with uneven heights. | Cards show three labels plus a compact remainder count; search results show four. |
-| Medium | The topic selector exposed hundreds of one-off migrated labels. | The filter was difficult to scan and operate. | The selector shows up to 30 popular topics and always includes Research when available. All labels remain searchable as text. |
+| Medium | Cards could show every migrated label. | Dense, noisy cards with uneven heights. | Each article has one or two curated subject tags plus the automatic Research tag where applicable. |
+| Medium | The topic selector exposed hundreds of one-off migrated labels. | The filter was difficult to scan and operate. | The selector lists all active topics. Tag links open the same exact filter, including for less common topics. |
 | Medium | Google-hosted display fonts were render-blocking. | Extra third-party request and an overly editorial visual tone. | The site now uses a fast system sans-serif and system monospace stack. |
 | Medium | Keyboard focus and skip navigation were missing. | Keyboard navigation was harder to follow. | Added a skip link, visible focus states, and current-page navigation state. |
 | Medium | Analytics loaded immediately whenever its build variable was present. | UK/EEA visitors had no prior choice and no persistent withdrawal control. | Analytics now uses a basic consent flow that blocks Google code until acceptance, remembers the choice for 180 days, and exposes Cookie settings in the footer. |
@@ -31,13 +31,19 @@ Zensical was considered, but its current focus is technical documentation and it
 
 ## Content quality observations
 
+- The December 2026 review consolidated 450 labels across 144 articles into
+  29 subject topics and Research. `src/post-labels.ts` defines the vocabulary
+  and the collection schema checks the number and spelling of labels.
+  Optional `search_terms` contribute to full-text search without adding tags.
+  The static search index and the selector use the same topic names.
 - Several migrated posts have no description, so their cards contain only the title and metadata. New or high-traffic posts should receive concise frontmatter descriptions.
 - New posts developed from the separate research workflow may include an optional `research_id` matching `AR_[0-9]{4,}`. This is frontmatter-only provenance: reader-facing source sections link directly to important external evidence and do not expose the internal dossier ID. The public build does not read or depend on the research repository.
 - New articles include public [Research notes](design-system.md#research-notes)
   in the Markdown body. This keeps the notes searchable in the archive and
   allows the static page to display them without a separate data request.
   The article script opens the disclosure for a direct link. The battery
-  calculator loads only where its form appears. Existing articles can adopt
+  comparison and home UPS runtime calculators load only where their
+  respective forms appear. Existing articles can adopt
   the pattern individually.
 - The build derives the Research label from the public `<details id="research-notes">`
   block. The homepage, article header, search index and topic counts use

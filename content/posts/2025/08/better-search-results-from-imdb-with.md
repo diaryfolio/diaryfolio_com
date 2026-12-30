@@ -6,9 +6,7 @@ legacy_url: "/2025/08/better-search-results-from-imdb-with.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-8885461232783215129"
 author: "df"
 labels:
-  - "imdb"
-  - "api"
-  - "movie"
+  - "Search"
 ---
 
 

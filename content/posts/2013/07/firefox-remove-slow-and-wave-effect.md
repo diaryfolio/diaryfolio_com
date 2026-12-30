@@ -6,12 +6,8 @@ legacy_url: "/2013/07/firefox-remove-slow-and-wave-effect.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-4089706551179779203"
 author: "df"
 labels:
-  - "firefox wavy"
-  - "firefox hardware acceleration"
-  - "Technology"
-  - "Firefox slow"
-  - "disable firefox hardware"
-  - "firefox slow in external monitor"
+  - "Web & Browsers"
+search_terms: ["Firefox hardware acceleration"]
 ---
 
 <div dir="ltr" trbidi="on">

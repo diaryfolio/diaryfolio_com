@@ -4,11 +4,8 @@ date: "2026-08-25T00:00:00.000Z"
 legacy_url: "/2026/08/passport-photos-gimp-3-print-sheet.html"
 author: "df"
 labels:
-  - "GIMP"
-  - "passport photo"
-  - "photo printing"
-  - "Technology"
-  - "DIY"
+  - "Passports & Visas"
+search_terms: ["Photo printing"]
 description: "A modern GIMP 3 workflow for arranging permitted 35 x 45 mm ID photos on a 6 x 4 inch print, with clear limits for UK passport applications."
 ---
 

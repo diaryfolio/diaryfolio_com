@@ -6,9 +6,7 @@ legacy_url: "/2016/03/vmware-to-virtualbox-migration.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-51654125337692517"
 author: "df"
 labels:
-  - "virtualbox"
-  - "vmware"
-  - "iaas"
+  - "Virtualisation"
 ---
 
 <div dir="ltr" trbidi="on">

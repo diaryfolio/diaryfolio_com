@@ -6,11 +6,9 @@ legacy_url: "/2013/06/keepass-password-safe-bulk-actions.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-5264716290794772348"
 author: "df"
 labels:
-  - "bulk password change"
-  - "keepass batch mode"
-  - "keepass"
-  - "keepass bulk"
-  - "Technology"
+  - "Security"
+  - "Identity & Access"
+search_terms: ["Bulk password change"]
 ---
 
 <div dir="ltr" trbidi="on">

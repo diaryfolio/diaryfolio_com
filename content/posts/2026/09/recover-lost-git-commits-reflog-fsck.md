@@ -6,9 +6,6 @@ research_id: "AR_1019"
 author: "df"
 labels:
   - "Git"
-  - "Development"
-  - "Recovery"
-  - "Operations"
 description: "A safe recovery workflow for commits hidden by reset, rebase, amend, branch deletion or detached HEAD work."
 ---
 

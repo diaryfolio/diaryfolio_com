@@ -10,8 +10,7 @@ const labelCounts = posts.flatMap(getPostLabels).reduce<Record<string, number>>(
 }, {});
 const labels = Object.entries(labelCounts)
   .filter(([label]) => label !== researchLabel)
-  .sort(([labelA, countA], [labelB, countB]) => countB - countA || labelA.localeCompare(labelB))
-  .slice(0, 30)
+  .sort(([labelA], [labelB]) => labelA.localeCompare(labelB))
   .map(([label]) => label);
 ---
 
@@ -65,11 +64,10 @@ const labels = Object.entries(labelCounts)
           : `Showing 24 newest of ${found.length} articles`;
         results.innerHTML = visible.length
           ? visible.map((post) => {
-              const visibleLabels = post.labels.slice(0, 4);
-              const hiddenLabels = post.labels.length - visibleLabels.length;
-              const tags = visibleLabels.map((label) => `<span>${escapeHtml(label)}</span>`).join('');
-              const more = hiddenLabels > 0 ? `<span class="tag-more">+${hiddenLabels}</span>` : '';
-              return `<article class="result-card"><p class="eyebrow">${dateLabel(post.date)}</p><h2><a href="${escapeHtml(post.url)}">${escapeHtml(post.title)}</a></h2>${post.description ? `<p>${escapeHtml(post.description)}</p>` : ''}<p class="tags">${tags}${more}</p></article>`;
+              const tags = post.labels.map((label) =>
+                `<a href="/search.html?tag=${encodeURIComponent(label)}">${escapeHtml(label)}</a>`
+              ).join('');
+              return `<article class="result-card"><p class="eyebrow">${dateLabel(post.date)}</p><h2><a href="${escapeHtml(post.url)}">${escapeHtml(post.title)}</a></h2>${post.description ? `<p>${escapeHtml(post.description)}</p>` : ''}<p class="tags">${tags}</p></article>`;
             }).join('')
           : '<p class="empty-result">No articles matched that search. Try a broader phrase or another topic.</p>';
         results.setAttribute('aria-busy', 'false');

@@ -6,10 +6,8 @@ legacy_url: "/2022/01/deploying-awx-into-kubernetes.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-4490383588069464734"
 author: "df"
 labels:
-  - "kubernetes"
-  - "awx"
-  - "automation"
-  - "ansible"
+  - "Kubernetes"
+  - "DevOps & Automation"
 ---
 
 <p>&nbsp;</p><h1>Deploying awx into kubernetes</h1><h2>Intro</h2><p>AWX provides a web-based user interface, REST API, and task engine built on top of Ansible. This article will summarise steps of installing AWX into Kubernetes&nbsp;using Operator</p><h2>Pre-Reqs</h2><p></p><ul><li>Familiarity with Kubernetes (k8s)</li><li>Bit powerful node machine of 4vCPU &amp; 8GB RAM</li><li>AWX is exposed on port 9080, so enable firewall accordingly (As default port 80 will have collision mostly in a Kubernetes environment)</li></ul><p></p><p></p><h2>Build Operator from code (Optional Step)</h2><div>Unfortunately at the time of writing, the official repository doesn't give a operator yaml directly, but suggests to build from code. But we use a pre-built operator yaml and hence below step of creating from source-code is optional</div><div><pre><code>apiVersion: v1

@@ -6,8 +6,8 @@ legacy_url: "/2022/01/google-domains-setting-up-customised.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-4346573342090360893"
 author: "df"
 labels:
-  - "Domains"
-  - "Web development"
+  - "Networking"
+  - "Web & Browsers"
 ---
 
 <h2>🔍 Summary</h2>

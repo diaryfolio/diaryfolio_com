@@ -6,14 +6,8 @@ legacy_url: "/2013/07/google-chromecast-vs-raspberry-pi-vs.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-3402133475939285470"
 author: "df"
 labels:
-  - "raspberry pi vs roku"
-  - "chromecast"
-  - "apple tv vs google chromecast"
-  - "Technology"
-  - "android"
-  - "raspberry pi vs chromecast"
-  - "roku vs chromecast"
-  - "raspberry pi"
+  - "Hardware"
+  - "Streaming"
 ---
 
 <div dir="ltr" trbidi="on">

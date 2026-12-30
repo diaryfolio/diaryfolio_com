@@ -5,10 +5,9 @@ legacy_url: "/2026/09/ebpf-bpftrace-live-linux-debugging.html"
 research_id: "AR_1023"
 author: "df"
 labels:
-  - "Linux"
-  - "eBPF"
-  - "Troubleshooting"
-  - "Observability"
+  - "Linux & Unix"
+  - "Logging & Observability"
+search_terms: ["Troubleshooting"]
 description: "A careful first set of bpftrace probes for system calls, failed file opens, process execution and latency histograms."
 ---
 

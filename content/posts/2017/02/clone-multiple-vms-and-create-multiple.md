@@ -6,12 +6,9 @@ legacy_url: "/2017/02/clone-multiple-vms-and-create-multiple.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-2824146948681785547"
 author: "df"
 labels:
-  - "virtual machine"
-  - "virtualbox"
-  - "devops"
-  - "vm"
-  - "vmware"
-  - "vagrant"
+  - "Virtualisation"
+  - "DevOps & Automation"
+search_terms: ["VMware"]
 ---
 
 <div dir="ltr" trbidi="on">
