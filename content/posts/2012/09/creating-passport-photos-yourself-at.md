@@ -6,13 +6,8 @@ legacy_url: "/2012/09/creating-passport-photos-yourself-at.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-8605420899835207344"
 author: "df"
 labels:
-  - "passport photos"
-  - "UKBA"
-  - "create passport"
-  - "photo printing"
-  - "self passport photo"
-  - "UKBA passport photo"
-  - "Business"
+  - "Passports & Visas"
+search_terms: ["UKBA", "Photo printing"]
 ---
 
 <div dir="ltr" trbidi="on">

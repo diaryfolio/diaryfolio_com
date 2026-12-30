@@ -29,6 +29,8 @@ For every new article, add [expandable Research notes](docs/design/design-system
 at the end and link to them near the start. The notes live in the article
 Markdown and include a worked check, assumptions and source links.
 The site adds the **Research** tag automatically from the notes disclosure.
+Choose one or two [article topics](docs/design/design-system.md#article-topics)
+for `labels`. Use optional `search_terms` for useful aliases and abbreviations.
 
 ## GitHub Pages deployment
 

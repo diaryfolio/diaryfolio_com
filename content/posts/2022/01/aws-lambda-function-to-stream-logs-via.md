@@ -6,11 +6,8 @@ legacy_url: "/2022/01/aws-lambda-function-to-stream-logs-via.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-8398212528823179026"
 author: "df"
 labels:
-  - "logstash"
-  - "lambda"
-  - "sqs"
-  - "siem"
-  - "aws"
+  - "Data Engineering"
+  - "Logging & Observability"
 ---
 
 <h2>Summary</h2><p>As part of logging and monitoring strategy it is quite important to emit data from AWS services to another service or system or aggregation layer. <a href="https://aws.amazon.com/sqs/" target="_blank">AWS SQS </a>(Amazon Simple Queue Service) is a great tool to communicate between such micro-services with real-time &amp; between software components at any volume.</p><p>Aim of this article is a snippet to stream logs via SQS to an external service (like logstash or siem tools) using Lambda Function</p><h2>Pre-Reqs</h2><p></p><ul><li>Permission to pull data from specific SQS queue</li></ul><p></p><h2>Steps</h2><p></p><ul><li>Ensure lambda function can reach the SQS queue</li><li>Below is a snippet of code to push the data in real-time</li></ul>

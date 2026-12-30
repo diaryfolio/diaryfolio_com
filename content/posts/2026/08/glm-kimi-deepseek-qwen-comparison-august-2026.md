@@ -5,11 +5,8 @@ legacy_url: "/2026/08/glm-kimi-deepseek-qwen-comparison-august-2026.html"
 research_id: "AR_1001"
 author: "df"
 labels:
-  - "AI"
-  - "LLM"
-  - "Coding Agents"
-  - "Model Evaluation"
-  - "Open Models"
+  - "AI & Machine Learning"
+search_terms: ["LLM", "Model Evaluation", "Open Models"]
 description: "An evidence-led August 2026 comparison of GLM-5.3, Kimi K3, DeepSeek-V4-Pro-0813, and Qwen3.8-Max for coding, agents, deployment, and open-weight use."
 ---
 

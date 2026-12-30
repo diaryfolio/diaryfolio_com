@@ -6,9 +6,8 @@ legacy_url: "/2014/05/imdb-api-and-url-based-search-parameters.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-2937617759587066710"
 author: "df"
 labels:
-  - "api"
-  - "imdb"
-  - "Technology"
+  - "Web Development"
+  - "Search"
 ---
 
 <div dir="ltr" trbidi="on">

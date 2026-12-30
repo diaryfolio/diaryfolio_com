@@ -26,6 +26,19 @@ The system uses native system fonts to avoid render-blocking font downloads.
 
 Technical metadata, tags, dates, code labels, and the footer use the system monospace stack. Body copy remains sans-serif for consistent screen readability.
 
+## Article topics
+
+Give each article one primary topic and a second only when it helps readers
+find related work. Use the shared list in `src/post-labels.ts`. Prefer
+specific groups such as Batteries, Kubernetes or Passports & Visas. Keep
+product names, tools, synonyms and acronyms searchable through the article
+text or `search_terms` when they add useful search matches.
+
+Each visible tag links to the exact topic in search. Article headers, homepage
+cards and search results show the same complete set with Research first when
+present. Use the compact tag style with a visible focus ring and allow wrapping
+on phones. The search selector lists every used topic with its article count.
+
 ## Editorial voice
 
 - Articles use concise, direct technical prose with short sentences and
@@ -87,8 +100,8 @@ Quick read or the lead. The section starts closed and opens when a reader
 follows that link or a link to a heading inside the notes.
 
 The public disclosure earns the **Research** tag. It appears first on the
-article, homepage card and search result. On the article and homepage it
-links to the filtered search page. Keep the usual topic labels in frontmatter
+article, homepage card and search result. It links to the filtered search
+page. Keep the usual topic labels in frontmatter
 and let the site derive Research from the notes.
 
 Write the notes in the article Markdown. Use native `details` and `summary`
@@ -121,7 +134,9 @@ public explanations and keep internal identifiers and editorial material private
 Add a calculator when changing an assumption helps readers understand the
 result. Label inputs and units, supply meaningful defaults, handle invalid
 values, offer Reset and announce the updated result in text. Keep a worked
-example visible without scripts. Load the calculator only on its article.
+example visible without scripts. Use the shared `research-calculator` form
+style for inputs, reset controls and results. Load each calculator only on
+its article.
 Verify the disclosure, deep links, keyboard controls and any calculations in
 both themes at desktop and phone widths.
 

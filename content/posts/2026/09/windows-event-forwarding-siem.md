@@ -5,10 +5,9 @@ legacy_url: "/2026/09/windows-event-forwarding-siem.html"
 research_id: "AR_1014"
 author: "df"
 labels:
-  - "Windows"
   - "SIEM"
-  - "Cybersecurity"
-  - "Operations"
+  - "Windows"
+search_terms: ["Cybersecurity"]
 description: "A technical Windows Event Forwarding design covering source-initiated subscriptions, bookmarks, heartbeats, latency modes and health checks."
 ---
 

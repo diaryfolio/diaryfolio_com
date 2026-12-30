@@ -6,7 +6,8 @@ legacy_url: "/2013/08/curl-siteminder-automation-automating.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-6652573803693454629"
 author: "df"
 labels:
-  - "Technology"
+  - "Identity & Access"
+  - "DevOps & Automation"
 ---
 
 <div dir="ltr" trbidi="on">

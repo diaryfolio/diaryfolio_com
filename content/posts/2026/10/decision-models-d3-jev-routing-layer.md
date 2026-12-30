@@ -5,10 +5,8 @@ legacy_url: "/2026/10/decision-models-d3-jev-routing-layer.html"
 research_id: "AR_1026"
 author: "df"
 labels:
-  - "Artificial Intelligence"
-  - "Model Routing"
-  - "Ollama"
-  - "Decision Models"
+  - "AI & Machine Learning"
+search_terms: ["Artificial Intelligence", "Model Routing"]
 description: "A practical guide to using compact choice, yes/no and score models as a fast routing and gating layer inside AI products."
 ---
 

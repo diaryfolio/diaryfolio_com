@@ -6,11 +6,8 @@ legacy_url: "/2014/03/chromecast-vs-miracast-and-miracast.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-3803914300687616147"
 author: "df"
 labels:
-  - "streaming"
-  - "chromecast"
-  - "apple tv"
-  - "Technology"
-  - "miracast"
+  - "Hardware"
+  - "Streaming"
 ---
 
 <div dir="ltr" trbidi="on">

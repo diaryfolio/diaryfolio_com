@@ -6,11 +6,8 @@ legacy_url: "/2015/03/usb-type-c-new-standard-of-data.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-7461111114438603007"
 author: "KK2"
 labels:
-  - "usb 3.1"
-  - "usbc"
-  - "usb c"
-  - "usb type-c"
-  - "macbook"
+  - "Hardware"
+search_terms: ["USB-C", "USBC"]
 ---
 
 <div dir="ltr" trbidi="on">

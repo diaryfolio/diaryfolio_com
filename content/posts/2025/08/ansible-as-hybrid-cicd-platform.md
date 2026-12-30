@@ -6,12 +6,8 @@ legacy_url: "/2025/08/ansible-as-hybrid-cicd-platform.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-5795093945538571464"
 author: "df"
 labels:
-  - "ansible"
-  - "cicd"
-  - "github"
-  - "gitlab"
-  - "jenkins"
-  - "ado"
+  - "DevOps & Automation"
+search_terms: ["CI/CD", "Jenkins"]
 ---
 
 <h2>Summary</h2>

@@ -6,9 +6,8 @@ research_id: "AR_1005"
 author: "df"
 labels:
   - "Robotics"
-  - "Energy"
-  - "Power Grids"
-  - "China"
+  - "Infrastructure"
+search_terms: ["Power Grids"]
 description: "Chinese field reports show robots working on live 10 kV lines. Real photo links, grounding rings explained, and the limits of reported savings."
 ---
 

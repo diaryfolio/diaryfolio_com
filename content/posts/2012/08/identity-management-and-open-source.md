@@ -6,11 +6,8 @@ legacy_url: "/2012/08/identity-management-and-open-source.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-7207562497065762214"
 author: "df"
 labels:
-  - "enterprise Single Sign-on"
-  - "identity management"
-  - "Open source alternative siteminder"
-  - "esso"
-  - "Technology"
+  - "Identity & Access"
+search_terms: ["Enterprise Single Sign-on"]
 ---
 
 <div dir="ltr" trbidi="on">

@@ -5,9 +5,8 @@ legacy_url: "/2026/08/robot-guided-lung-biopsy-oxford-ion.html"
 research_id: "AR_1004"
 author: "df"
 labels:
-  - "Medical Technology"
   - "Robotics"
-  - "Healthcare"
+search_terms: ["Healthcare", "Medical Technology"]
 description: "Oxford's new lung biopsy service uses robotic bronchoscopy. How it works, what two trials show, and what patients should not assume."
 ---
 

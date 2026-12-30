@@ -14,5 +14,5 @@ const imageSrc = imageMatch?.[1];
   <p class="eyebrow"><time datetime={post.data.date}>{date.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}</time></p>
   <h2><a href={post.data.legacy_url}>{post.data.title}</a></h2>
   {post.data.description && <p>{post.data.description}</p>}
-  <PostTags post={post} limit={3} />
+  <PostTags post={post} />
 </article>

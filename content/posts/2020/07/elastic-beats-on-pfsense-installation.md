@@ -6,11 +6,7 @@ legacy_url: "/2020/07/elastic-beats-on-pfsense-installation.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-3848823481222519700"
 author: "Kk"
 labels:
-  - "pfsense"
-  - "vagrant"
-  - "elastic"
-  - "beats"
-  - "siem"
+  - "Logging & Observability"
 ---
 
 

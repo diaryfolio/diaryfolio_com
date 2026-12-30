@@ -5,10 +5,7 @@ legacy_url: "/2026/09/syslog-transport-udp-tcp-tls-relp.html"
 research_id: "AR_1008"
 author: "df"
 labels:
-  - "Operations"
-  - "Syslog"
-  - "SIEM"
-  - "Networking"
+  - "Logging & Observability"
 description: "A technical comparison of syslog over UDP, framed TCP, TLS and RELP, including failure detection, acknowledgements and queue design."
 ---
 

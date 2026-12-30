@@ -6,10 +6,8 @@ legacy_url: "/2014/03/dawn-of-satellite-communication-sat.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-6033956081532627923"
 author: "df"
 labels:
-  - "electronics"
-  - "satellite"
-  - "communication"
-  - "Technology"
+  - "Infrastructure"
+  - "Networking"
 ---
 
 <div dir="ltr" trbidi="on">

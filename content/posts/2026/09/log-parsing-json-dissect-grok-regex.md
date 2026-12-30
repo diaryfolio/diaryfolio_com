@@ -5,10 +5,9 @@ legacy_url: "/2026/09/log-parsing-json-dissect-grok-regex.html"
 research_id: "AR_1013"
 author: "df"
 labels:
+  - "Logging & Observability"
   - "Data Engineering"
-  - "Logstash"
-  - "SIEM"
-  - "Operations"
+search_terms: ["SIEM"]
 description: "A technical decision guide for structured JSON, delimiter parsing, Grok and regular expressions, including failure routing and schema tests."
 ---
 

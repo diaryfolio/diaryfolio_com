@@ -1,21 +1,15 @@
 ---
 import type { CollectionEntry } from 'astro:content';
-import { getPostLabels, researchLabel } from '../post-labels';
+import { getPostLabels } from '../post-labels';
 
 interface Props {
   post: CollectionEntry<'posts'>;
-  limit: number;
 }
 
-const { post, limit } = Astro.props;
+const { post } = Astro.props;
 const labels = getPostLabels(post);
-const visibleLabels = labels.slice(0, limit);
-const hiddenLabelCount = labels.length - visibleLabels.length;
 ---
 
-{visibleLabels.length > 0 && <p class="tags">
-  {visibleLabels.map(label => label === researchLabel
-    ? <a href={`/search.html?tag=${researchLabel}`}>{label}</a>
-    : <span>{label}</span>)}
-  {hiddenLabelCount > 0 && <span class="tag-more">+{hiddenLabelCount}</span>}
-</p>}
+<p class="tags">
+  {labels.map(label => <a href={`/search.html?tag=${encodeURIComponent(label)}`}>{label}</a>)}
+</p>

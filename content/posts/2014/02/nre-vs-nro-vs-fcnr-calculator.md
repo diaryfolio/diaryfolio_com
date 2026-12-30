@@ -6,14 +6,8 @@ legacy_url: "/2014/02/nre-vs-nro-vs-fcnr-calculator.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-6804966362824465589"
 author: "df"
 labels:
-  - "NRO vs NRE vs FCNR"
-  - "NRO vs NRE"
-  - "NRI"
-  - "NRE vs NRO vs FCNR"
-  - "Indian Fixed Deposit NRI"
-  - "INR devaluation"
-  - "Business"
-  - "NRI bank accounts"
+  - "Finance & Economics"
+search_terms: ["NRI bank accounts", "Indian Fixed Deposit NRI"]
 ---
 
 <div dir="ltr" trbidi="on">

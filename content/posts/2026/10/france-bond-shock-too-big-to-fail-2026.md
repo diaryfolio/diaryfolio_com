@@ -5,10 +5,8 @@ legacy_url: "/2026/10/france-bond-shock-too-big-to-fail-2026.html"
 research_id: "AR_1024"
 author: "df"
 labels:
-  - "Finance"
-  - "France"
-  - "Eurozone"
-  - "Sovereign Debt"
+  - "Finance & Economics"
+search_terms: ["Sovereign Debt", "Eurozone"]
 description: "France's 10-year rate has climbed sharply. A practical look at the fiscal pressure, market signals and limits of ECB and ESM support."
 ---
 

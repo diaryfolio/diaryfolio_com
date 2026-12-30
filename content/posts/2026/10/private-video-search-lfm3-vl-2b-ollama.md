@@ -5,10 +5,9 @@ legacy_url: "/2026/10/private-video-search-lfm3-vl-2b-ollama.html"
 research_id: "AR_1025"
 author: "df"
 labels:
-  - "Artificial Intelligence"
-  - "Enterprise Search"
-  - "Ollama"
-  - "Video"
+  - "AI & Machine Learning"
+  - "Search"
+search_terms: ["Artificial Intelligence", "Enterprise Search"]
 description: "A practical architecture for turning private video into searchable, time-coded segments with LFM3-VL-2B, transcripts, embeddings and access controls."
 ---
 

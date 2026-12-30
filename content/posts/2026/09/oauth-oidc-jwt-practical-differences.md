@@ -5,10 +5,8 @@ legacy_url: "/2026/09/oauth-oidc-jwt-practical-differences.html"
 research_id: "AR_1020"
 author: "df"
 labels:
+  - "Identity & Access"
   - "Security"
-  - "Identity"
-  - "OAuth"
-  - "Web Development"
 description: "A practical map of OAuth delegation, OpenID Connect login, access tokens, ID tokens and safe JWT validation."
 ---
 

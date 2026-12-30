@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480" role="img" aria-labelledby="title description">
+  <title id="title">Microtek 3000 home UPS power paths</title>
+  <desc id="description">Grid power enters the house distribution board. One branch supplies mains-only circuits. A grounded outlet feeds the UPS AC input. The internal battery takes over during an outage. The AC output serves only selected backup circuits. A licensed contractor must design and test the installation.</desc>
+  <defs>
+    <marker id="grid-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L10 5 0 10Z" fill="#455e70"/>
+    </marker>
+    <marker id="backup-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L10 5 0 10Z" fill="#087286"/>
+    </marker>
+    <linearGradient id="case" x2="0" y2="1">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e4ecf0"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="480" fill="#f7fafb"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle" fill="#192c38">
+    <g fill="#fff" stroke="#a6b9c6" stroke-width="2">
+      <rect x="18" y="20" width="186" height="118" rx="10"/>
+      <rect x="264" y="20" width="192" height="118" rx="10"/>
+      <rect x="516" y="20" width="186" height="118" rx="10"/>
+      <rect x="18" y="219" width="186" height="154" rx="10"/>
+    </g>
+    <g stroke="#455e70" stroke-width="4" fill="none" marker-end="url(#grid-arrow)">
+      <path d="M204 79H255"/>
+      <path d="M456 79H507"/>
+      <path d="M360 138V170H111V210"/>
+      <path d="M204 296H255"/>
+    </g>
+    <g stroke="#455e70" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M91 91L111 35 131 91M99 70H123M103 58L123 70M119 58L99 70M85 53H137L111 35Z M90 53V60M132 53V60M94 79H128"/>
+      <rect x="322" y="36" width="76" height="44" rx="4" fill="#edf2f4"/>
+      <path d="M341 37V79M360 37V79M379 37V79M331 49V63M350 49V63M369 49V63M388 49V63" stroke-width="4"/>
+      <path d="M580 56L609 32 638 56M586 52V84H632V52M602 84V65H616V84"/>
+      <rect x="77" y="236" width="68" height="66" rx="10" fill="#edf2f4"/>
+    </g>
+    <g fill="#455e70">
+      <circle cx="111" cy="251" r="6"/>
+      <circle cx="94" cy="279" r="5.5"/>
+      <circle cx="128" cy="279" r="5.5"/>
+    </g>
+    <g font-size="22" font-weight="700">
+      <text x="111" y="119">Grid supply</text>
+      <text x="360" y="105">Distribution</text>
+      <text x="360" y="128">board</text>
+      <text x="609" y="117">Mains only</text>
+      <text x="111" y="331">Grounded</text>
+      <text x="111" y="356">3-pin outlet</text>
+    </g>
+    <rect x="264" y="194" width="192" height="204" rx="12" fill="url(#case)" stroke="#455e70" stroke-width="2.5"/>
+    <text x="360" y="225" font-weight="700" font-size="23">Microtek 3000</text>
+    <rect x="300" y="240" width="120" height="35" rx="5" fill="#263f50"/>
+    <path d="M318 257H327L332 247 339 267 345 257H354" fill="none" stroke="#90e0e2" stroke-width="2.5"/>
+    <text x="390" y="264" font-size="19" fill="#fff" font-weight="600">UPS</text>
+    <g font-size="19" font-weight="650">
+      <text x="310" y="305">AC in</text>
+      <text x="406" y="305" fill="#086274">AC out</text>
+    </g>
+    <path d="M346 298H366" stroke="#087286" stroke-width="3" marker-end="url(#backup-arrow)"/>
+    <rect x="280" y="326" width="160" height="55" rx="7" fill="#dcefee" stroke="#087286" stroke-width="1.5"/>
+    <path d="M360 326V312" stroke="#087286" stroke-width="3" marker-end="url(#backup-arrow)"/>
+    <text x="360" y="350" font-weight="700" font-size="20" fill="#075666">LFP battery</text>
+    <text x="360" y="373" font-size="19" fill="#075666">2.56 kWh</text>
+    <path d="M456 296H507" stroke="#087286" stroke-width="5" marker-end="url(#backup-arrow)"/>
+    <rect x="516" y="219" width="186" height="154" rx="10" fill="#ecf8f7" stroke="#087286" stroke-width="2.5"/>
+    <g fill="none" stroke="#087286" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M592 265C579 250 592 234 609 234S639 250 626 265L619 273H599Z M599 282H619M605 291H613"/>
+      <path d="M609 224V217M580 234L574 228M638 234L644 228" transform="translate(0 7)"/>
+    </g>
+    <g font-size="22" font-weight="700" fill="#075666">
+      <text x="609" y="330">Selected</text>
+      <text x="609" y="355">backup loads</text>
+    </g>
+    <path d="M18 419H702" stroke="#c4d3dc" stroke-width="2"/>
+    <text x="360" y="448" font-size="21" font-weight="650">Only the selected loads receive battery power.</text>
+    <text x="360" y="472" font-size="18" fill="#455e70">Connection overview for a licensed electrical contractor</text>
+  </g>
+</svg>

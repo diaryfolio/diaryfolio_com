@@ -6,7 +6,7 @@ legacy_url: "/2012/09/passport-photo-creation-non-techies.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-8518385791784054834"
 author: "df"
 labels:
-  - "Business"
+  - "Passports & Visas"
 ---
 
 <div dir="ltr" trbidi="on">

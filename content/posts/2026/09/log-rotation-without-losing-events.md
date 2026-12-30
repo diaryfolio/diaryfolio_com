@@ -5,10 +5,8 @@ legacy_url: "/2026/09/log-rotation-without-losing-events.html"
 research_id: "AR_1011"
 author: "df"
 labels:
-  - "Linux"
-  - "Operations"
-  - "Logging"
-  - "Filebeat"
+  - "Linux & Unix"
+  - "Logging & Observability"
 description: "How log writers and collectors behave during rename-create and copytruncate rotation, including inodes, offsets and a safe verification test."
 ---
 

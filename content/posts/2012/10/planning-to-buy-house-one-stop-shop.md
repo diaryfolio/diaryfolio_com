@@ -6,16 +6,8 @@ legacy_url: "/2012/10/planning-to-buy-house-one-stop-shop.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-3462064264010684281"
 author: "df"
 labels:
-  - "houseprices"
-  - "renting vs buying"
-  - "one stop shop"
-  - "leasehold"
-  - "house buying tips"
-  - "UK house prices"
-  - "mortgage guide"
-  - "house buying"
-  - "house mortgages"
-  - "Business"
+  - "Property"
+search_terms: ["Leasehold", "UK house prices", "Mortgages"]
 ---
 
 <div dir="ltr" trbidi="on">

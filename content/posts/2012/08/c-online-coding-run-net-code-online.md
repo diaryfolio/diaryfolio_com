@@ -6,11 +6,8 @@ legacy_url: "/2012/08/c-online-coding-run-net-code-online.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-5949242383991165262"
 author: "df"
 labels:
-  - "csharp online"
-  - "c# online"
-  - "run .net online"
-  - ".net runtime"
-  - "Technology"
+  - "Programming"
+search_terms: ["CSharp", ".NET runtime"]
 ---
 
 <div dir="ltr" trbidi="on">

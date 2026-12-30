@@ -6,7 +6,7 @@ legacy_url: "/2013/11/arithmeticmath-calculations-using-shell.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-1587742379260394711"
 author: "df"
 labels:
-  - "Technology"
+  - "Programming"
 ---
 
 <div dir="ltr" trbidi="on">

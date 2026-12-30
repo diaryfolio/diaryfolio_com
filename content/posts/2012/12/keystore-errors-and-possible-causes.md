@@ -6,13 +6,7 @@ legacy_url: "/2012/12/keystore-errors-and-possible-causes.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-5456904109352780724"
 author: "df"
 labels:
-  - "cacerts"
-  - "java"
-  - "keytool"
-  - "Technology"
-  - "trustcacerts"
-  - "alias"
-  - "keystore"
+  - "Security"
 ---
 
 <div dir="ltr" trbidi="on">

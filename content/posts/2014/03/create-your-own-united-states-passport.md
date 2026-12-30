@@ -6,12 +6,8 @@ legacy_url: "/2014/03/create-your-own-united-states-passport.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-6485348932525750616"
 author: "df"
 labels:
-  - "passport photo"
-  - "US passport photo"
-  - "Technology"
-  - "oci photo requirements"
-  - "create passport"
-  - "OCI photo"
+  - "Passports & Visas"
+search_terms: ["OCI photo requirements", "US passport photo"]
 ---
 
 <div dir="ltr" trbidi="on">

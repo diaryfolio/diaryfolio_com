@@ -6,9 +6,9 @@ legacy_url: "/2012/03/housing-and-financial-bubble.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-4188404848133777457"
 author: "df"
 labels:
-  - "UK house prices"
-  - "uk house price crash"
-  - "Business"
+  - "Property"
+  - "Finance & Economics"
+search_terms: ["UK house price crash"]
 ---
 
 <div dir="ltr" trbidi="on">

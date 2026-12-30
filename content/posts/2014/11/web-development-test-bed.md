@@ -6,10 +6,7 @@ legacy_url: "/2014/11/web-development-test-bed.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-3623191175340207831"
 author: "KK2"
 labels:
-  - "CSS"
-  - "api"
-  - "javascript"
-  - "Web development"
+  - "Web Development"
 ---
 
 <div dir="ltr" trbidi="on">

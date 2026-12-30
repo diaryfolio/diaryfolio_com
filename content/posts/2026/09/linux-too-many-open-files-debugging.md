@@ -5,10 +5,8 @@ legacy_url: "/2026/09/linux-too-many-open-files-debugging.html"
 research_id: "AR_1022"
 author: "df"
 labels:
-  - "Linux"
-  - "Troubleshooting"
-  - "Operations"
-  - "Performance"
+  - "Linux & Unix"
+search_terms: ["Troubleshooting"]
 description: "A practical investigation of EMFILE, ENFILE, file-descriptor growth, sockets, deleted files and systemd limits."
 ---
 

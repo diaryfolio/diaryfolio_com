@@ -218,6 +218,8 @@ workflow so a deployment uses the current unit.
 and a link to it near the lead. Apply the pattern to recent articles with
 linked research. Include a worked check, assumptions, limits and source links.
 Use an interactive calculator where readers benefit from varying an input.
+Calculators share form controls and layout. The article loads the relevant
+calculation only when its form is present.
 
 **Why:** Readers can reproduce an estimate or inspect the evidence without
 interrupting the main argument.
@@ -244,3 +246,21 @@ the topic is rare. The public block is the authority for the tag.
 Search links preserve the selected topic and any text query.
 
 **Details:** [Research notes](design-system.md#research-notes)
+
+## D-018 - Use a compact, linked topic vocabulary
+
+**Status:** Accepted
+
+**Decision:** Use one or two editorial topics per article from the shared
+vocabulary. Keep the automatic Research tag from D-017. Link every visible
+tag to the exact search filter and list all active topics in the selector.
+
+**Why:** Repeated spellings, generic labels and one-off phrases made related
+articles hard to find. A small set of consistent names gives readers a
+predictable way to browse the archive.
+
+**Consequences:** Writers can supply optional search terms for useful aliases.
+The collection validates topic choices. Add a topic when it describes a
+distinct group of articles and document the change.
+
+**Details:** [Article topics](design-system.md#article-topics)

@@ -6,14 +6,9 @@ legacy_url: "/2012/03/house-prices-in-uk.html"
 source_id: "tag:blogger.com,1999:blog-5931535581904587661.post-6505946840742299301"
 author: "df"
 labels:
-  - "houseprices"
-  - "buy or rent"
-  - "buy-vs-rent"
-  - "UK house prices"
-  - "long term real trend"
-  - "house price trends"
-  - "Nationwide"
-  - "Business"
+  - "Property"
+  - "Finance & Economics"
+search_terms: ["Buy or rent", "UK house prices", "Nationwide"]
 ---
 
 <div dir="ltr" trbidi="on">
